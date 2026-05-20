@@ -1,0 +1,2637 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Textos del sitio web UPB — upb.edu (v3 — iconos SVG, sin emojis)</title>
+<style>
+  :root {
+    --primary: #1f3864;
+    --secondary: #2e75b6;
+    --accent: #f5a623;
+    --text: #1a1a1a;
+    --muted: #666;
+    --bg: #fafafa;
+    --card: #ffffff;
+    --border: #e5e5e5;
+    --code-bg: #f4f4f7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    margin: 0;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  .layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    min-height: 100vh;
+  }
+  /* Sidebar */
+  .sidebar {
+    background: var(--primary);
+    color: white;
+    padding: 24px 0;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+  }
+  .sidebar h1 {
+    margin: 0 24px 8px;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .sidebar p {
+    margin: 0 24px 20px;
+    font-size: 12px;
+    color: #b8c5db;
+  }
+  .search-box {
+    margin: 0 16px 20px;
+  }
+  .search-box input {
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 6px;
+    background: rgba(255,255,255,0.15);
+    color: white;
+    font-size: 13px;
+  }
+  .search-box input::placeholder { color: #b8c5db; }
+  .search-box input:focus { outline: 2px solid var(--accent); background: rgba(255,255,255,0.25); }
+  .nav { padding: 0 8px; }
+  .nav a {
+    display: block;
+    color: #d6dfee;
+    text-decoration: none;
+    padding: 6px 16px;
+    font-size: 13px;
+    border-radius: 4px;
+    margin-bottom: 1px;
+  }
+  .nav a:hover { background: rgba(255,255,255,0.1); color: white; }
+  .nav a.section { font-weight: 700; color: white; margin-top: 14px; }
+  .nav a.sub { padding-left: 30px; font-size: 12px; }
+  .nav a.subsub { padding-left: 44px; font-size: 11.5px; color: #a8b6cc; }
+  /* Main */
+  .main {
+    padding: 40px 56px 80px;
+    max-width: 980px;
+  }
+  h1.page-title {
+    font-size: 34px;
+    color: var(--primary);
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 12px;
+    margin-top: 48px;
+    margin-bottom: 24px;
+  }
+  h1.page-title:first-child { margin-top: 0; }
+  h2.section-title {
+    font-size: 22px;
+    color: var(--secondary);
+    margin-top: 32px;
+    margin-bottom: 12px;
+  }
+  h3.subsection {
+    font-size: 17px;
+    color: #444;
+    margin-top: 24px;
+    margin-bottom: 8px;
+    font-style: italic;
+  }
+  ol { padding-left: 28px; }
+  ol li { margin: 4px 0; }
+  .route {
+    display: inline-block;
+    background: var(--code-bg);
+    color: var(--primary);
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-family: 'Monaco', 'Menlo', monospace;
+    font-size: 13px;
+    margin-left: 12px;
+    vertical-align: middle;
+  }
+  .quote {
+    border-left: 3px solid var(--accent);
+    padding: 8px 16px;
+    margin: 12px 0;
+    font-style: italic;
+    color: #444;
+    background: #fffbf0;
+  }
+  .program-list {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 24px;
+    margin: 12px 0;
+  }
+  .program-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 14px;
+  }
+  .program-item:last-child { border-bottom: none; }
+  .program-item strong { color: var(--primary); }
+  .program-meta {
+    color: var(--muted);
+    font-size: 12px;
+    display: block;
+    margin-top: 2px;
+  }
+  .note {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 20px 0;
+    font-size: 14px;
+  }
+  .note strong { color: #b8860b; }
+  .index-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px 28px;
+    margin-bottom: 16px;
+  }
+  .index-card h3 { margin: 0 0 12px; color: var(--primary); }
+  .index-card ul { margin: 0; padding-left: 20px; }
+  .index-card li { margin: 2px 0; font-size: 14px; }
+  hr.divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 40px 0;
+  }
+  .hidden { display: none !important; }
+  .stats-bar {
+    display: flex;
+    gap: 20px;
+    margin: 24px 0;
+  }
+  .stat-card {
+    flex: 1;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 20px;
+    text-align: center;
+  }
+  .stat-card .num { display: block; font-size: 24px; font-weight: 700; color: var(--primary); }
+  .stat-card .label { font-size: 11px; color: var(--muted); text-transform: uppercase; }
+  @media (max-width: 900px) {
+    .layout { grid-template-columns: 1fr; }
+    .sidebar { position: relative; height: auto; max-height: 300px; }
+    .main { padding: 24px; }
+  }
+  .print-only { display: none; }
+  @media print {
+    .sidebar { display: none; }
+    .layout { grid-template-columns: 1fr; }
+    .main { padding: 0; }
+    .print-only { display: block; }
+  }
+
+  /* Iconos SVG inline */
+  .icon-wrap {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 6px;
+    vertical-align: -3px;
+  }
+  .icon-wrap .icon {
+    stroke-width: 2;
+  }
+  .nav a.section .icon-wrap {
+    margin-right: 8px;
+  }
+  h1.page-title .icon-wrap {
+    color: var(--accent);
+    margin-right: 10px;
+  }
+  h3 .icon-wrap {
+    color: var(--primary);
+  }
+  .note .icon-wrap {
+    color: #b8860b;
+  }
+  .search-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #b8c5db;
+    pointer-events: none;
+  }
+  .search-box {
+    position: relative;
+  }
+  .search-box input {
+    padding-left: 32px !important;
+  }
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <h1>Textos UPB</h1>
+    <p>upb.edu — extracción completa</p>
+    <div class="search-box">
+      <span class="search-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+      <input type="text" id="searchInput" placeholder="Buscar texto...">
+    </div>
+    <nav class="nav" id="nav">
+      <a href="#indice" class="section"><span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg></span> Índice general</a>
+
+      <a href="#elementos-comunes" class="section">Elementos comunes</a>
+
+      <a href="#inicio" class="section">/inicio (Home)</a>
+
+      <a href="#programas" class="section">/programas</a>
+      <a href="#programas-pregrado" class="sub">/pregrado</a>
+      <a href="#programas-postgrado" class="sub">/postgrado</a>
+      <a href="#postgrado-exeed" class="subsub">/exeed</a>
+      <a href="#postgrado-doctorados" class="subsub">/doctorados</a>
+      <a href="#postgrado-maestrias" class="subsub">/maestrías</a>
+      <a href="#postgrado-diplomados" class="subsub">/diplomados</a>
+      <a href="#programas-formacion-continua" class="sub">/formación continua</a>
+      <a href="#programas-vida-universitaria" class="sub">/vida universitaria</a>
+
+      <a href="#postula" class="section">/postula-a-la-upb</a>
+
+      <a href="#internacionalizacion" class="section">/internacionalización</a>
+      <a href="#intl-movilidad" class="sub">/movilidad-hacia-el-mundo</a>
+      <a href="#intl-estudiantes" class="sub">/estudiantes-internacionales</a>
+      <a href="#intl-titulacion" class="sub">/titulación-paralela</a>
+
+      <a href="#vinculacion" class="section">/vinculación-profesional</a>
+      <a href="#vinc-asesorias" class="sub">/asesorías</a>
+      <a href="#vinc-alumni" class="sub">/alumni</a>
+
+      <a href="#investigacion" class="section">/investigación</a>
+      <a href="#inv-unidades" class="sub">/unidades</a>
+
+      <a href="#campus" class="section">/campus</a>
+      <a href="#campus-cbba" class="sub">/cochabamba</a>
+      <a href="#campus-lp" class="sub">/la-paz</a>
+      <a href="#campus-sc" class="sub">/santa-cruz</a>
+
+      <a href="#conocenos" class="section">/conócenos</a>
+      <a href="#con-filosofia" class="sub">/filosofía</a>
+      <a href="#con-rsu" class="sub">/rsu</a>
+      <a href="#con-acreditaciones" class="sub">/acreditaciones</a>
+      <a href="#con-directorio" class="sub">/directorio</a>
+      <a href="#con-gobierno" class="sub">/gobierno universitario</a>
+      <a href="#con-descargo" class="sub">/descargo</a>
+
+
+      <a href="#carreras-section" class="section"><span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span> Detalle de carreras (22)</a>
+      <a href="#car-administracion" class="sub">Administración de Empresas</a>
+      <a href="#car-analitica" class="sub">Analítica Gerencial de Datos</a>
+      <a href="#car-economia" class="sub">Economía</a>
+      <a href="#car-comercial" class="sub">Ingeniería Comercial</a>
+      <a href="#car-financiera" class="sub">Ingeniería Financiera</a>
+      <a href="#car-marketing" class="sub">Marketing y Logística</a>
+      <a href="#car-rni" class="sub">Relaciones y Negocios Internacionales</a>
+      <a href="#car-comunicacion" class="sub">Comunicación</a>
+      <a href="#car-derecho" class="sub">Derecho</a>
+      <a href="#car-diseno" class="sub">Diseño Gráfico</a>
+      <a href="#car-turismo" class="sub">Gerencia Global en Turismo y Hospitalidad</a>
+      <a href="#car-psicologia" class="sub">Psicología Organizacional</a>
+      <a href="#car-arquitectura" class="sub">Arquitectura</a>
+      <a href="#car-civil" class="sub">Ingeniería Civil</a>
+      <a href="#car-produccion" class="sub">Ingeniería de la Producción</a>
+      <a href="#car-medioambiente" class="sub">Ingeniería del Medio Ambiente y Energías Alternativas</a>
+      <a href="#car-industrial" class="sub">Ingeniería Industrial y de Sistemas</a>
+      <a href="#car-bioingenieria" class="sub">Bioingeniería en Recursos Naturales</a>
+      <a href="#car-ia" class="sub">Ingeniería de Inteligencia Artificial</a>
+      <a href="#car-sistemas" class="sub">Ingeniería de Sistemas Computacionales</a>
+      <a href="#car-electromecanica" class="sub">Ingeniería Electromecánica</a>
+      <a href="#car-telecomunicaciones" class="sub">Ingeniería Electrónica y Telecomunicaciones</a>
+
+      <a href="#centros-section" class="section"><span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></svg></span> Detalle de centros (20)</a>
+      <a href="#cen-cipi" class="sub">Centro de Investigaciones en Procesos Industr...</a>
+      <a href="#cen-cioe" class="sub">Centro de Investigaciones Ópticas y Energías</a>
+      <a href="#cen-cinti" class="sub">Centro de Investigaciones en Nuevas Tecnologí...</a>
+      <a href="#cen-cica" class="sub">Centro de Investigaciones en Ingeniería Civil...</a>
+      <a href="#cen-ciau" class="sub">Centro de Investigaciones en Arquitectura y U...</a>
+      <a href="#cen-citie" class="sub">Centro de Innovación en Tecnologías de Inform...</a>
+      <a href="#cen-cif" class="sub">Centro de Investigaciones Fitoquímicas (CIF)</a>
+      <a href="#cen-iic" class="sub">Instituto de Inteligencia Computacional (IIC)</a>
+      <a href="#cen-radio" class="sub">Laboratorio de Radiocomunicaciones</a>
+      <a href="#cen-litir" class="sub">Laboratorio de Innovación Tecnológica Industr...</a>
+      <a href="#cen-ccms" class="sub">Centro de Control y Monitoreo de Satélites</a>
+      <a href="#cen-col" class="sub">Centro de Operaciones Logísticas</a>
+      <a href="#cen-cibiot" class="sub">Centro de Investigaciones en Biotecnología</a>
+      <a href="#cen-lea" class="sub">Laboratorio de Energías Alternativas</a>
+      <a href="#cen-ciee" class="sub">Centro de Investigaciones Económicas y Empres...</a>
+      <a href="#cen-cegie" class="sub">Centro de Generación de Información y Estadís...</a>
+      <a href="#cen-ciif" class="sub">Centro de Investigación e Innovación en Finan...</a>
+      <a href="#cen-cich" class="sub">Centro de Investigación en Comunicación y Hum...</a>
+      <a href="#cen-labex" class="sub">Laboratorio de Economía Experimental (LABEX)</a>
+      <a href="#cen-cij" class="sub">Centro de Investigaciones Jurídicas</a>
+
+      <a href="#paginas-no-procesadas" class="section"><span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span> Páginas no procesadas</a>
+    </nav>
+  </aside>
+
+  <main class="main">
+
+    <!-- ÍNDICE GENERAL -->
+    <section id="indice">
+      <h1 class="page-title"><span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg></span> Índice general del sitio</h1>
+      <p>Este documento contiene los textos en español extraídos del sitio <strong>www.upb.edu</strong>. El sitio nuevo (hecho en Framer) está organizado por <strong>páginas estructurales</strong> y <strong>listados</strong>; las páginas individuales (cada diplomado, cada maestría) se enlazan desde los listados pero se omiten aquí porque cambian con frecuencia (fechas de inicio, modalidades, etc.).</p>
+
+      <div class="stats-bar">
+        <div class="stat-card"><span class="num">25</span><span class="label">Páginas principales</span></div>
+        <div class="stat-card"><span class="num">22</span><span class="label">Carreras detalladas ✓</span></div>
+        <div class="stat-card"><span class="num">20</span><span class="label">Centros detallados ✓</span></div>
+        <div class="stat-card"><span class="num">14</span><span class="label">Maestrías vigentes</span></div>
+        <div class="stat-card"><span class="num">19+</span><span class="label">Diplomados vigentes</span></div>
+      </div>
+
+      <div class="note">
+        <span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></span> <strong>Tip:</strong> Usa la búsqueda (arriba a la izquierda) para encontrar cualquier texto rápidamente. También puedes usar <kbd>Ctrl+F</kbd> / <kbd>Cmd+F</kbd> del navegador.
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ELEMENTOS COMUNES -->
+    <section id="elementos-comunes">
+      <h1 class="page-title">Elementos comunes a todas las páginas</h1>
+
+      <h2 class="section-title">Menú de navegación superior</h2>
+      <ol>
+        <li>PROGRAMAS</li>
+        <li>POSTULA A LA UPB</li>
+        <li>INTERNACIONALIZACIÓN</li>
+        <li>VINCULACIÓN PROFESIONAL</li>
+        <li>INVESTIGACIÓN</li>
+        <li>CAMPUS</li>
+        <li>CONÓCENOS</li>
+        <li>Select Language</li>
+        <li>Español</li>
+        <li>ES</li>
+      </ol>
+
+      <h2 class="section-title">Pie de página (Footer)</h2>
+      <ol>
+        <li>CAMPUS JULIO LEÓN PRADO - JLP COCHABAMBA</li>
+        <li>Av. Cap. Víctor Ustáriz Km. 6.5</li>
+        <li>Teléfono: +591 (4)4178100 - +591 (4)4268287</li>
+        <li>Admisiones Pregrado</li>
+        <li>Teléfono: +591 78362269</li>
+        <li>CAMPUS FERNANDO ILLANES DE LA RIVA - FIR LA PAZ</li>
+        <li>Camino Achocalla Km. 3.5</li>
+        <li>Teléfono: +591 (2) 2165700</li>
+        <li>Admisiones Pregrado</li>
+        <li>Teléfono: +591 77201229</li>
+        <li>CAMPUS SANTA CRUZ</li>
+        <li>Prolongación Av. Piraí entre 6to y 7mo anillo</li>
+        <li>Teléfono: +591 (3) 50850020</li>
+        <li>Admisiones Pregrado</li>
+        <li>Teléfono: +591 72139181</li>
+        <li>© UPB 2026. All Rights Reserved</li>
+      </ol>
+
+      <h2 class="section-title">Bloque "La mejor universidad privada de Bolivia" (recurrente)</h2>
+      <ol>
+        <li>La mejor universidad privada de Bolivia</li>
+        <li>El prestigio de la UPB está respaldado por rankings y acreditaciones internacionales.</li>
+        <li>Puesto 201+ en la maestría en finanzas a nivel mundial</li>
+        <li>La mejor universidad privada de Bolivia</li>
+        <li>Top 9 escuela de negocios en latinoamérica</li>
+        <li>La única universidad en Bolivia con 5 estrellas en:</li>
+        <li>Con estándares internacionales de gestión y educación</li>
+        <li>La única universidad acreditada en Bolivia</li>
+        <li>Una universidad con acreditaciones: 7 carreras acreditadas</li>
+        <li>Top 8 escuelas de negocios en Latinoamérica y el Caribe</li>
+        <li>Ver acreditaciones</li>
+      </ol>
+
+      <h2 class="section-title">Banner inferior (recurrente)</h2>
+      <ol>
+        <li>LA UNIVERSIDAD PRIVADA #1 DE BOLIVIA</li>
+        <li>TOP 10 MEJORES ESCUELAS DE NEGOCIOS EN AMÉRICA LATINA</li>
+        <li>#1 REPUTACIÓN DE EMPLEADORES DE BOLIVIA</li>
+      </ol>
+    </section>
+
+    <hr class="divider">
+
+    <!-- /INICIO -->
+    <section id="inicio">
+      <h1 class="page-title">/inicio (Home) <span class="route">https://www.upb.edu</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>FORMANDO LÍDERES PARA EL DESARROLLO DE BOLIVIA</li>
+      </ol>
+
+      <h2 class="section-title">Sección Noticias</h2>
+      <ol>
+        <li>Descubre los últimos acontecimientos de la UPB</li>
+        <li>Noticias</li>
+        <li>Ir a noticias</li>
+      </ol>
+
+      <h2 class="section-title">Sección Agenda</h2>
+      <ol>
+        <li>Agenda</li>
+        <li>Acreditación Becas 100 mejores — Proceso de Admisión — Campus Santa Cruz — 8:30 a.m.</li>
+        <li>Examen Becas con Altura y Beca Talento — Proceso de Admisión — Campus F.I.R. - La Paz — 8:30 a.m.</li>
+        <li>Examen Becas 100 mejores — Proceso de Admisión — Campus Santa Cruz — 8:30 a.m.</li>
+        <li>Visita encargado de negocios de la Unión Europea — Internacionalización — Campus F.I.R. - La Paz — 9:00 a.m.</li>
+        <li>Almuerzo con la Fundación Patiño — Alianzas y relaciones públicas — Edificio Postgrado - La Paz — 12:30 p.m.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Vive la experiencia UPB</h2>
+      <ol>
+        <li>Vive la experiencia UPB</li>
+        <li>En la UPB se considera el desarrollo personal como un pilar fundamental de la preparación profesional.</li>
+        <li>Descubre más</li>
+      </ol>
+
+      <h2 class="section-title">Sección Nuestros programas</h2>
+      <ol>
+        <li>Nuestros programas</li>
+        <li>Descubre nuestra oferta académica y encuentra el programa perfecto para ti.</li>
+        <li>Pregrado — Formación integral para afrontar los desafíos tecnológicos y laborales del futuro. — Conocer más</li>
+        <li>Postgrado — Formación avanzada para el liderazgo profesional multidimensional. — Conocer más</li>
+        <li>Formación Continua y Extensión Universitaria — Formación especializada para fortalecer tu perfil profesional. — Conocer más</li>
+      </ol>
+
+      <h2 class="section-title">Sección Investigación</h2>
+      <ol>
+        <li>Investigación</li>
+        <li>Invertimos más de 4 millones de dólares anualmente para contar con los mejores estudiantes del país.</li>
+        <li>publicaciones — hasta 2026</li>
+        <li>proyectos ejecutados con financiamiento externo — hasta 2025</li>
+        <li>centros de investigación — En Bolivia</li>
+        <li>Conocer más</li>
+        <li>Postula ahora</li>
+      </ol>
+
+      <h2 class="section-title">Sección Inicia tu postulación</h2>
+      <ol>
+        <li>Inicia tu postulación</li>
+        <li>Regístrate y recibe asesoramiento personalizado de nuestro equipo de admisiones.</li>
+        <li>Postular ahora</li>
+      </ol>
+    </section>
+
+    <hr class="divider">
+
+    <!-- /PROGRAMAS -->
+    <section id="programas">
+      <h1 class="page-title">/programas <span class="route">/programas</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Programas</li>
+        <li>Formando líderes para el desarrollo del país</li>
+      </ol>
+
+      <h2 class="section-title">Sección Explora a profundidad</h2>
+      <ol>
+        <li>Explora a profundidad:</li>
+        <li>Pregrado — Formación integral para afrontar los desafíos tecnológicos y laborales del futuro. — Conocer más</li>
+        <li>Postgrado — Formación avanzada para el liderazgo profesional multidimensional. — Conocer más</li>
+        <li>Formación Continua y Extensión Universitaria — Formación especializada para fortalecer tu perfil profesional. — Conocer más</li>
+      </ol>
+
+      <h2 class="section-title">Sección Vida universitaria</h2>
+      <ol>
+        <li>Vida universitaria</li>
+        <li>Vive la experiencia UPB más allá del aula: deportes, cultura, voluntariados y UPB Match, el evento más esperado por los UPBinos, donde se unen talento, creatividad y trabajo en equipo.</li>
+        <li>Ver más</li>
+      </ol>
+
+      <h2 class="section-title">Sección Conoce nuestras sedes</h2>
+      <ol>
+        <li>Conoce nuestras sedes</li>
+        <li>Un entorno diseñado para el aprendizaje, la innovación y la comunidad donde cada espacio potencia tu crecimiento</li>
+        <li>Campus Cochabamba — Explorar</li>
+        <li>Campus La Paz — Explorar</li>
+        <li>Campus Santa Cruz — Explorar</li>
+      </ol>
+    </section>
+
+    <!-- /PROGRAMAS/PREGRADO -->
+    <section id="programas-pregrado">
+      <h1 class="page-title">/programas/pregrado <span class="route">/programas/pregrado</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Programas (breadcrumb)</li>
+        <li>Pregrado</li>
+        <li>Programas que combinan formación académica, innovación y visión internacional</li>
+      </ol>
+
+      <h2 class="section-title">Sección Descubre la carrera que es para ti</h2>
+      <ol>
+        <li>Descubre la carrera que es para ti</li>
+        <li><strong>Escuela de Negocios Olave School of Business y Facultad de Ciencias Empresariales y Derecho</strong></li>
+        <li>Administración de Empresas</li>
+        <li>Analítica Gerencial de Datos</li>
+        <li>Economía</li>
+        <li>Ingeniería Comercial</li>
+        <li>Ingeniería Financiera</li>
+        <li>Marketing y Logística</li>
+        <li>Relaciones y Negocios Internacionales</li>
+        <li>Comunicación</li>
+        <li>Derecho</li>
+        <li>Diseño Gráfico</li>
+        <li>Gerencia Global en Turismo y Hospitalidad</li>
+        <li>Psicología Organizacional</li>
+        <li><strong>Escuela de Desarrollo Tecnológico e Innovación y Facultad de Ingenierías y Arquitectura</strong></li>
+        <li>Arquitectura</li>
+        <li>Ingeniería Civil</li>
+        <li>Ingeniería de la Producción</li>
+        <li>Ingeniería del Medio Ambiente y Energías Alternativas</li>
+        <li>Ingeniería Industrial y de Sistemas</li>
+        <li>Bioingeniería en Recursos Naturales</li>
+        <li>Ingeniería de Inteligencia Artificial</li>
+        <li>Ingeniería de Sistemas Computacionales</li>
+        <li>Ingeniería Electromecánica</li>
+        <li>Ingeniería Electrónica y Telecomunicaciones</li>
+      </ol>
+
+      <div class="note">
+        <span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span> <strong>Nota sobre páginas individuales de carrera:</strong> El sitio nuevo de UPB (hecho en Framer) <strong>no tiene una página individual por carrera</strong> bajo <code>/programas/pregrado/[carrera]</code>. La información detallada de cada carrera (perfil profesional, malla curricular, docentes) existe en el sitio legacy bajo URLs del tipo <code>www.upb.edu/pregrado/facultad-X/ciudad/carrera</code>, pero esas páginas requieren extracción adicional página por página (22 carreras × 3 campus = 66 URLs).
+      </div>
+    </section>
+
+    <!-- /PROGRAMAS/POSTGRADO -->
+    <section id="programas-postgrado">
+      <h1 class="page-title">/programas/postgrado <span class="route">/programas/postgrado</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Programas (breadcrumb)</li>
+        <li>Postgrado</li>
+        <li>Amplia oferta académica diseñada para impulsar tu crecimiento profesional</li>
+      </ol>
+
+      <h2 class="section-title">Sección Explora a profundidad</h2>
+      <ol>
+        <li>Explora a profundidad:</li>
+        <li>EXEED - Escuela de Educación Ejecutiva — Tu siguiente nivel en liderazgo comienza aquí. — Conocer más</li>
+        <li>Doctorados — Lidera investigaciones de primer nivel y alcanza la cima de la excelencia académica. — Conocer más</li>
+        <li>Maestrías — Impulsa tu carrera con formación especializada y liderazgo estratégico. — Conocer más</li>
+        <li>Diplomados — Especialización práctica para fortalecer tu perfil profesional. — Conocer más</li>
+      </ol>
+
+      <h2 class="section-title">Sección Observatorio de Políticas Públicas</h2>
+      <ol>
+        <li>Observatorio de Políticas Públicas</li>
+        <li>Artículos de Política Pública: Otra Manera de Encarar los Problemas Sociales</li>
+        <li>Artículos de Política Pública: Otra Manera de Encarar los Problemas Sociales II</li>
+        <li>Resúmenes de Política Pública para Impulsar el Desarrollo Económico Municipal</li>
+      </ol>
+    </section>
+
+    <!-- /POSTGRADO/EXEED -->
+    <section id="postgrado-exeed">
+      <h1 class="page-title">/programas/postgrado/exeed <span class="route">/postgrado/exeed</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Formación Continua para un Mundo en Cambio</li>
+        <li>Programas para líderes estratégicos</li>
+        <li>Ver Programas</li>
+        <li>Más Información</li>
+      </ol>
+
+      <h2 class="section-title">Sección ¿Qué es EXEED?</h2>
+      <ol>
+        <li>¿Qué es EXEED?</li>
+        <li>Es la Escuela de Educación Ejecutiva enfocada en fortalecer el liderazgo estratégico de la alta dirección para transformar organizaciones y superar los desafíos más exigentes del entorno empresarial.</li>
+        <li>EXEED tiene como objetivo desarrollar líderes empresariales de alto nivel con visión estratégica, capacidad de toma de decisiones en contextos complejos y compromiso con la excelencia corporativa, a través de programas ejecutivos diseñados para potenciar la competitividad, la innovación y la sostenibilidad en el ámbito organizacional.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Metodología (QS Rating System)</h2>
+      <ol>
+        <li>QS Rating System</li>
+        <li>Dirigido a:</li>
+        <li>Metodología EXEED:</li>
+        <li>Aprende con propósito, crece con libertad</li>
+        <li><strong>De la teoría a la práctica</strong> — Casos reales, simulaciones y retos estratégicos.</li>
+        <li><strong>Conecta y colabora</strong> — Trabaja con pares y perfiles multidisciplinarios.</li>
+        <li><strong>Aprende de los mejores</strong> — Docentes con trayectoria global y experiencia directiva.</li>
+        <li><strong>Reflexiona y crece</strong> — Coaching, diagnósticos y planificación personalizada.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Lo que diferencia a EXEED: su flexibilidad</h2>
+      <ol>
+        <li>Lo que diferencia a EXEED es su flexibilidad:</li>
+        <li><strong>Paso 1:</strong> Elige entre más de 10 Programas Ejecutivos o Materias para altos directivos</li>
+        <li><strong>Paso 2:</strong> Haz combinaciones estratégicamente para lograr una certificación</li>
+        <li><strong>Paso 3:</strong> Completa las certificaciones y obtén tu MBA Executive</li>
+        <li>Accede a Programas Ejecutivos o Materias según tus objetivos. Combina las que más te aportan y certifícate con total flexibilidad.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Programas Ejecutivos</h2>
+      <ol>
+        <li>Programas Ejecutivos</li>
+        <li><strong>Strategy for a Changing World (PE-EMC)</strong> — 10 horas | 15 CCBs — Diseñado para líderes que enfrentan entornos cambiantes, este programa aborda estrategias innovadoras para un mundo en transformación.</li>
+      </ol>
+    </section>
+
+    <!-- /POSTGRADO/DOCTORADOS -->
+    <section id="postgrado-doctorados">
+      <h1 class="page-title">/programas/postgrado/doctorados <span class="route">/postgrado/doctorados</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Postgrado (breadcrumb)</li>
+        <li>Doctorados</li>
+      </ol>
+
+      <h2 class="section-title">Programas vigentes</h2>
+      <div class="program-list">
+        <div class="program-item"><strong>Doctorado en Economía y Administración de Empresas con énfasis en Economía</strong><span class="program-meta">Inicio: 21 de julio de 2023 — Modalidad: Presencial - Nacional — Duración: 3 años — En curso</span></div>
+        <div class="program-item"><strong>Doctorado en Economía y Administración de Empresas con énfasis en Administración de empresas</strong><span class="program-meta">Inicio: 21 de julio de 2025 — Modalidad: Presencial - Nacional — Duración: 3 años — En curso</span></div>
+      </div>
+    </section>
+
+    <!-- /POSTGRADO/MAESTRIAS -->
+    <section id="postgrado-maestrias">
+      <h1 class="page-title">/programas/postgrado/maestrias <span class="route">/postgrado/maestrias</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Postgrado (breadcrumb)</li>
+        <li>Maestrías</li>
+      </ol>
+
+      <h2 class="section-title">Programas vigentes</h2>
+      <div class="program-list">
+        <div class="program-item"><strong>Master in Finance</strong><span class="program-meta">Inicio: 30 de junio de 2025 — Modalidad: Presencial - Nacional — Duración: 18 meses — En curso</span></div>
+        <div class="program-item"><strong>MADE</strong><span class="program-meta">Inicio: 8 de septiembre de 2025 — Modalidad: Virtual - Nacional — Duración: 18 meses — En curso</span></div>
+        <div class="program-item"><strong>MBA Full Time 2026 La Paz</strong><span class="program-meta">Inicio: 16 de febrero de 2026 — Modalidad: Presencial - La Paz — Duración: 15 meses — En curso</span></div>
+        <div class="program-item"><strong>MBA Full Time 2026 Cochabamba</strong><span class="program-meta">Inicio: 16 de febrero de 2026 — Modalidad: Presencial - Cochabamba — Duración: 15 meses — En curso</span></div>
+        <div class="program-item"><strong>Maestría en Ingeniería Estructural, Patología y Diseño Sísmico</strong><span class="program-meta">Inicio: 13 de abril de 2026 — Modalidad: Virtual - Nacional — Duración: 18 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Maestría en Ingeniería de Control, Instrumentación y Automatización Industrial</strong><span class="program-meta">Inicio: 11 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 18 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Maestría en Gestión Pública de Gobierno</strong><span class="program-meta">Inicio: 11 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 18 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Maestría en Productividad y Calidad</strong><span class="program-meta">Inicio: 11 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 18 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Maestría en Ingeniería Eléctrica y Energía</strong><span class="program-meta">Inicio: 11 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 18 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Maestría en Ingeniería de Mantenimiento y Productividad Industrial</strong><span class="program-meta">Inicio: 11 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 18 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>MBA Full Time 2026 Santa Cruz</strong><span class="program-meta">Inicio: 18 de mayo de 2026 — Modalidad: Presencial - Santa Cruz — Duración: 15 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>MBA Finanzas Corporativas</strong><span class="program-meta">Inicio: 8 de junio de 2026 — Modalidad: Virtual - Nacional — Duración: 18 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>MBA Analytics Management</strong><span class="program-meta">Inicio: 13 de julio de 2026 — Modalidad: Virtual - Nacional — Duración: 18 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>MADE Supply Chain Management</strong><span class="program-meta">Inicio: 20 de julio de 2026 — Modalidad: Virtual - Nacional — Duración: 18 meses — Inscripción vigente</span></div>
+      </div>
+    </section>
+
+    <!-- /POSTGRADO/DIPLOMADOS -->
+    <section id="postgrado-diplomados">
+      <h1 class="page-title">/programas/postgrado/diplomados <span class="route">/postgrado/diplomados</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Postgrado (breadcrumb)</li>
+        <li>Diplomados</li>
+      </ol>
+
+      <h2 class="section-title">Programas vigentes</h2>
+      <div class="program-list">
+        <div class="program-item"><strong>Diplomado en Gestión Integral de Riesgos Financieros</strong><span class="program-meta">Inicio: 1 de diciembre de 2025 — Modalidad: Virtual - Nacional — Duración: 5 meses — En curso</span></div>
+        <div class="program-item"><strong>Diplomado Gestión Financiera</strong><span class="program-meta">Inicio: 6 de abril de 2026 — Modalidad: Virtual - Nacional — Duración: 4 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Diplomado en Asesores de Inversión, Operadores de bolsa y estructuradores PYME</strong><span class="program-meta">Inicio: 13 de abril de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Diplomado en Gestión de la Cadena Logística y Distribución</strong><span class="program-meta">Inicio: 17 de abril de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — En curso</span></div>
+        <div class="program-item"><strong>Diplomado en Inteligencia Artificial, Estrategias y Aplicaciones en la Empresa</strong><span class="program-meta">Inicio: 20 de abril de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — En curso</span></div>
+        <div class="program-item"><strong>Diplomado en Dirección, Planificación y Ejecución de Proyectos de Construcción con enfoque en la filosofía LEAN</strong><span class="program-meta">Inicio: 20 de abril de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — En curso</span></div>
+        <div class="program-item"><strong>Diplomado en Gestión Profesional Ágil de Proyectos - Con Certificación Scrum Master</strong><span class="program-meta">Inicio: 27 de abril de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Diplomado en gestión de proyectos y gerencia según PMI</strong><span class="program-meta">Inicio: 11 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Diplomado en Ingeniería y Tecnología de Energías Renovables, Eficiencia Energética y Electromovilidad</strong><span class="program-meta">Inicio: 11 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Diplomado en Exploración, Perforación, Caracterización de Reservorios y Producción de Hidrocarburos</strong><span class="program-meta">Inicio: 11 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Diplomado en Ingeniería de Seguridad, Medio Ambiente y Salud Ocupacional</strong><span class="program-meta">Inicio: 18 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Diplomado en Banca y Finanzas</strong><span class="program-meta">Inicio: 18 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Diplomado en Infraestructura vial</strong><span class="program-meta">Inicio: 18 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Diplomado en Supply Chain Management</strong><span class="program-meta">Inicio: 18 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Diplomado en Banca y Fintech</strong><span class="program-meta">Inicio: 18 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Diplomado en people analytics e inteligencia artificial generativa, gestión moderna de Recursos Humanos</strong><span class="program-meta">Inicio: 18 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Diplomado en Diseño Digital e Inteligencia Artificial aplicado a proyectos de Construcción y Arquitectura</strong><span class="program-meta">Inicio: 18 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Diplomado en Marketing Digital Avanzado y Automatización de Procesos con IA</strong><span class="program-meta">Inicio: 25 de mayo de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses — Inscripción vigente</span></div>
+        <div class="program-item"><strong>Diplomado en métodos cuantitativos</strong><span class="program-meta">Inicio: 8 de junio de 2026 — Modalidad: Virtual - Nacional — Duración: 5 meses</span></div>
+      </div>
+    </section>
+
+    <!-- /FORMACION CONTINUA -->
+    <section id="programas-formacion-continua">
+      <h1 class="page-title">/programas/formacion-continua-y-extension-universitaria <span class="route">/formación-continua</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Programas (breadcrumb)</li>
+        <li>Formación Continua y Extensión Universitaria</li>
+        <li>Especialízate con cursos, programas expertos y diplomados diseñados para adaptarse a tu tiempo y modalidad de estudio</li>
+      </ol>
+
+      <h2 class="section-title">Sección Explora a profundidad</h2>
+      <ol>
+        <li>Explora a profundidad:</li>
+        <li>Diplomados — Formación especializada para liderar el cambio, dominar la estrategia y llevar tu gestión al siguiente nivel. — Conocer más</li>
+        <li>Expertos — Especialización avanzada y profunda en áreas estratégicas críticas de la industria. — Conocer más</li>
+        <li>Cursos Cortos — Capacitación intensiva y especializada para el dominio técnico inmediato en tu área. — Conocer más</li>
+        <li>Programas in Company — Programas cerrados diseñados para empresas e instituciones, adaptados a sus necesidades específicas como diplomados, expertos o cursos de capacitación. — Contactar</li>
+      </ol>
+
+      <div class="note">
+        <span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span> La oferta específica de Formación Continua varía dinámicamente. Los programas individuales se enlazan desde el listado superior y siguen el patrón <code>/programas/formacion-continua-y-extension-universitaria/[nombre-programa]</code>.
+      </div>
+    </section>
+
+    <!-- /VIDA UNIVERSITARIA -->
+    <section id="programas-vida-universitaria">
+      <h1 class="page-title">/programas/vida-universitaria <span class="route">/vida-universitaria</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Programas (breadcrumb)</li>
+        <li>Vida universitaria</li>
+      </ol>
+
+      <h2 class="section-title">Sección Explora a profundidad</h2>
+      <ol>
+        <li>Explora a profundidad:</li>
+        <li>Deportes — Descubre nuestras disciplinas, entrena y compite con formación y bienestar. — Conocer más</li>
+        <li>Cultura — Explora tu creatividad y sé parte de la comunidad cultural UPB. — Conocer más</li>
+        <li>Voluntariados — Súmate a proyectos que transforman realidades sociales, ambientales y comunitarias. — Conocer más</li>
+        <li>UPB Match — Vive el día más esperado y demuestra tu espíritu de equipo. — Conocer más</li>
+        <li>Orientación y Consejería Estudiantil — Acompañamiento cercano, confidencial y oportuno. — Conocer más</li>
+      </ol>
+
+      <h2 class="section-title">Contenido descriptivo (extraído del sitio de Desarrollo Estudiantil)</h2>
+      <h3 class="subsection">Deportes</h3>
+      <ol>
+        <li>Las actividades deportivas en la UPB buscan integrar la actividad académica con la práctica de diversas disciplinas deportivas, fomentando la salud, la convivencia y el sano esparcimiento en la comunidad universitaria.</li>
+        <li>Practicar deportes te ayudará a desarrollar habilidades como liderazgo, trabajo en equipo, establecimiento de metas y la comunicación efectiva, así como manejo de emociones.</li>
+        <li>Ofrecer a través de la práctica deportiva, buena salud, la convivencia y el sano esparcimiento de toda la Comunidad Universitaria.</li>
+        <li>Conformar con la Comunidad Universitaria, selecciones que representen competitivamente a la UPB, reforzando el sentido de pertenencia de nuestros alumnos con la Universidad.</li>
+        <li>Establecer una política en Deportes que articule el modelo académico y la formación integral fortaleciendo valores como: la disciplina, la sana competencia, la honestidad, el espíritu de equipo y la capacidad de superación.</li>
+      </ol>
+
+      <h3 class="subsection">Cultura</h3>
+      <ol>
+        <li>La unidad de actividades artístico-culturales ofrece a los estudiantes de la UPB una variedad de talleres y grupos artísticos, incluyendo música, teatro, danza jazz y más.</li>
+        <li>Se realizan jornadas culturales, talleres de escritura y fotografía, la revalorización de tradiciones bolivianas, festivales de cine, jardín vertical y otros festivales culturales.</li>
+      </ol>
+
+      <h3 class="subsection">Voluntariados</h3>
+      <ol>
+        <li>En la UPB también creemos en la importancia de la responsabilidad social universitaria. Por eso, ofrecemos un programa de voluntariados que te permitirá contribuir al desarrollo social y ambiental de la comunidad.</li>
+      </ol>
+
+      <h3 class="subsection">UPB Match</h3>
+      <ol>
+        <li>En coordinación con la Sociedad de Estudiantes de la UPB, se realizan torneos internos para la integración de los alumnos: UPB MATCH.</li>
+        <li>Torneo Tradicional (en coordinación con la Sociedad de Estudiantes) en el que participan todas las carreras en varias disciplinas deportivas y culturales y busca lograr que el estudiante se identifique con su carrera y compita en sano espíritu.</li>
+      </ol>
+
+      <h3 class="subsection">Orientación y Consejería</h3>
+      <ol>
+        <li>El Departamento de Orientación y Consejería de una universidad tiene como objetivo principal apoyar a los estudiantes en su desarrollo personal y profesional.</li>
+        <li>Para lograrlo, se enfoca en tres áreas clave: consejería educativa para ayudar en la toma de decisiones académicas, desarrollo personal para fomentar habilidades socioemocionales y de liderazgo, y seguimiento y apoyo académico para brindar asesoramiento en el rendimiento estudiantil.</li>
+      </ol>
+    </section>
+
+    <hr class="divider">
+
+    <!-- POSTULA -->
+    <section id="postula">
+      <h1 class="page-title">/postula-a-la-upb <span class="route">/postula-a-la-upb</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Postula a la UPB</li>
+        <li>Estudia en la mejor universidad del país</li>
+        <li>Comienza tu proceso de admisión</li>
+      </ol>
+
+      <h2 class="section-title">Sección Vive la experiencia UPB</h2>
+      <ol>
+        <li>Vive la experiencia UPB</li>
+        <li>Deportes — +30 actividades</li>
+        <li>Cultura — +25 espacios</li>
+        <li>Vida estudiantil — +80 clubes</li>
+        <li>Voluntariados — +25 espacios</li>
+        <li>Laboratorios — +25 espacios</li>
+        <li>UPB Match — +25 espacios</li>
+        <li>Descubre la vida universitaria</li>
+      </ol>
+
+      <h2 class="section-title">Sección ¿Por qué la UPB?</h2>
+      <ol>
+        <li>¿Por qué la UPB?</li>
+        <li>Calidad y reconocimiento internacional — Única universidad de Bolivia con 5 estrellas en empleabilidad, educación y educación en línea</li>
+        <li>Personalización y prestigio docente — La universidad de Bolivia con más docentes por estudiante. 3 de cada 10 docentes cuentan con doctorado</li>
+        <li>Excelencia estudiantil — Los mejores graduados de colegios del país escogen la UPB</li>
+        <li>Programas de doble titulación con universidades de alto prestigio — University of London (Inglaterra). PPA Business School (Francia)</li>
+        <li>Habla con tu asesor</li>
+      </ol>
+
+      <h2 class="section-title">Sección Descubre que carrera es para ti</h2>
+      <ol>
+        <li>Descubre que carrera es para ti</li>
+        <li>[Mismo listado de 22 carreras de /programas/pregrado]</li>
+      </ol>
+
+      <h2 class="section-title">Sección Conoce nuestras sedes</h2>
+      <ol>
+        <li>Conoce nuestras sedes</li>
+        <li>Campus Cochabamba — Explorar</li>
+        <li>Campus La Paz — Explorar</li>
+        <li>Campus Santa Cruz — Explorar</li>
+      </ol>
+
+      <h2 class="section-title">Sección Proceso de admisión</h2>
+      <ol>
+        <li>Proceso de admisión</li>
+        <li><strong>1 — Inicia tu postulación</strong> — Sube tus documentos a la plataforma de postulaciones: Ensayo / CV / Libreta de 5to secundaria</li>
+        <li><strong>2 — Programa la Prueba de Aptitud Académica (PAA)</strong> — Consulta las fechas disponibles. / Descarga las guías de estudio. / Regístrate en la fecha seleccionada.</li>
+        <li><strong>3 — Consulta los resultados</strong> — A través de la plataforma UPB. / Mediante tu asesor de postulación.</li>
+        <li><strong>4 — Recibe asesoría</strong> — Ante cualquier duda, consulta con tu asesor de postulación.</li>
+        <li>Postula ahora</li>
+      </ol>
+
+      <h2 class="section-title">Sección Becas y beneficios</h2>
+      <ol>
+        <li>Becas y beneficios</li>
+        <li><strong>Becas 100 Mejores y Mérito</strong> — Premian la excelencia académica de los mejores bachilleres con financiamiento hasta del 100% para estudiar cualquier carrera en la UPB.</li>
+        <li><strong>Becas Culturales y Deportivas</strong> — Reconocimiento al talento artístico y deportivo competitivo, apoyando a estudiantes que destacan en disciplinas culturales o deportivas.</li>
+        <li><strong>Beca Empresa</strong> — Financiamiento a través de alianzas con empresas para estudiantes destacados, con oportunidades de prácticas y vinculación profesional temprana.</li>
+        <li><strong>Beca Social</strong> — Apoyo financiero para estudiantes con mérito académico que enfrentan dificultades económicas, facilitando su acceso y permanencia en la universidad.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Egresados y Empleabilidad global</h2>
+      <ol>
+        <li>Egresados y Empleabilidad global</li>
+        <li>Invertimos más de 4 millones de dólares anualmente para contar con los mejores estudiantes del país.</li>
+        <li>+55k — Graduados conectados — En más de 35 países</li>
+        <li>90% — Trabaja en su primer año — Tras graduarse</li>
+        <li>92% — Satisfacción de empleadores — En Bolivia</li>
+      </ol>
+
+      <h2 class="section-title">Sección Contactos por campus</h2>
+      <ol>
+        <li>Contactos por campus</li>
+        <li>Cochabamba — Jazmín Butrón — jbutron@upb.edu — +591 62517184 — Contactar</li>
+        <li>La Paz — Mariela García — marielagarcia@upb.edu — +591 77201229 — Contactar</li>
+        <li>Santa Cruz — Julio Paredes — julioparedes@upb.edu — +591 67195952 — Contactar</li>
+      </ol>
+    </section>
+
+    <hr class="divider">
+
+    <!-- INTERNACIONALIZACION -->
+    <section id="internacionalizacion">
+      <h1 class="page-title">/internacionalizacion <span class="route">/internacionalizacion</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Internacionalización</li>
+        <li>Conoce el departamento de internacionalización y tus posibilidades de estudiar en el extranjero</li>
+      </ol>
+
+      <h2 class="section-title">Sección estadísticas</h2>
+      <ol>
+        <li>Convenios alrededor del mundo (+)</li>
+        <li>Países de destino (+)</li>
+        <li>Intercambios académicos en la última década (+)</li>
+      </ol>
+
+      <h2 class="section-title">Sección Movilidad Global</h2>
+      <ol>
+        <li>Movilidad Global</li>
+        <li>Explora las oportunidades de proyección global para la comunidad UPB y las opciones académicas para estudiantes internacionales que desean estudiar en cualquiera de nuestros tres campus.</li>
+        <li>Movilidad hacia el mundo — Explora las oportunidades internacionales para la comunidad UPB y las opciones académicas para estudiantes que desean estudiar en nuestros tres campus. — Estudiante UPB</li>
+        <li>Estudiantes internacionales — ¿Te gustaría vivir la experiencia UPB en Bolivia? Conoce los programas, iniciativas y oportunidades que ofrecemos a la comunidad internacional en nuestros tres campus. — Estudiante internacional</li>
+        <li>Titulación paralela y Pathway — Duplica tus oportunidades: titulación paralela y programas pathway con alcance global. — Conocer más</li>
+        <li>Becas y oportunidades Postgrado — Accede a maestrías, programas internacionales y becas que impulsan tu desarrollo académico y profesional. — Conocer más</li>
+      </ol>
+
+      <h2 class="section-title">Sección Decana</h2>
+      <ol>
+        <li>Fabiola Monje Cueto, Ph.D.</li>
+        <li>Decana Asociada de Internacionalización</li>
+        <li>internacionalizacion@upb.edu</li>
+        <li>+591 77990099</li>
+        <li>Buscamos alianzas con instituciones destacadas a nivel mundial. Contáctanos.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Financiadores</h2>
+      <ol>
+        <li>Financiadores Internacionales</li>
+      </ol>
+    </section>
+
+    <!-- MOVILIDAD HACIA EL MUNDO -->
+    <section id="intl-movilidad">
+      <h1 class="page-title">/internacionalizacion/movilidad-hacia-el-mundo <span class="route">/movilidad-hacia-el-mundo</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Internacionalización (breadcrumb)</li>
+        <li>Movilidad hacia el mundo</li>
+      </ol>
+
+      <h2 class="section-title">Sección ¿Te gustaría vivir una experiencia internacional?</h2>
+      <ol>
+        <li>¿Te gustaría vivir una experiencia internacional?</li>
+        <li>Explora oportunidades de intercambio, programas académicos y experiencias internacionales con la UPB. Amplía tu formación, fortalece tu perfil profesional y conecta con el mundo.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Actualmente ofrecemos</h2>
+      <ol>
+        <li>Actualmente ofrecemos:</li>
+        <li>Intercambios académicos — Estudia en el exterior y enriquece tu formación en entornos académicos internacionales. — Conocer más</li>
+        <li>Intercambios culturales — Vive experiencias culturales en otros países y desarrolla una visión global. — Conocer más</li>
+        <li>Pasantías — Adquiere experiencia laboral en el extranjero y fortalece tu perfil profesional con competencias globales. — Conocer más</li>
+      </ol>
+
+      <h2 class="section-title">Sección Experiencias (Testimonios)</h2>
+      <h3 class="subsection">Ariane Garrett — University of Bradford, Inglaterra</h3>
+      <div class="quote">El intercambio que realicé en Inglaterra fue simplemente la mejor experiencia de mi vida. Conocer a personas de todo el mundo fue un aporte cultural importante para mí, además de lograr generar una red de contactos que posteriormente aportarán valor a mi vida profesional.</div>
+
+      <h3 class="subsection">María Ángela Canedo — University of Oklahoma, E.E.U.U.</h3>
+      <div class="quote">Esta fue una experiencia que cambió completamente mi vida; me ayudó a crecer como persona y como diseñadora, aprendí a ser independiente económicamente, perfeccioné mi nivel de inglés y conocí mucho sobre diferentes culturas.</div>
+
+      <h3 class="subsection">Sergio Ramirez — Memorial University of Newfoundland, Canadá</h3>
+      <div class="quote">El nivel de estudio fue similar al de la UPB, también hubo actividades de convivencia muy divertidas. Los otros estudiantes y docentes fueron amables y recibí mucha ayuda en cuanto a trámites.</div>
+
+      <h2 class="section-title">Sección Contactos por campus</h2>
+      <ol>
+        <li>Contactos por campus</li>
+        <li>Cochabamba — Héloïse Calame — internacionalizacion-cb@upb.edu — +591 62625173 — Contactar</li>
+        <li>La Paz — Andrea Moscoso — andreamoscoso@upb.edu — +591 75218458 — Contactar</li>
+        <li>Santa Cruz — Eduardo Guzmán — eduardoguzman@upb.edu — +591 76303857 — Contactar</li>
+      </ol>
+
+      <h2 class="section-title">Programas específicos referenciados</h2>
+      <ol>
+        <li><strong>ISEP Exchange</strong> — Con más de 300 programas alrededor del mundo, tus opciones se amplían. Los destinos dependen de la carrera, la dificultad de entrar a las universidades, y de los espacios disponibles.</li>
+        <li><strong>Emerging Leaders of the Americas (ELAP)</strong> — Beca de excelencia del gobierno canadiense que permite realizar un intercambio de un semestre en una de las universidades aliadas en Canadá. Con un monto de CAN 7.200.- (dólares canadienses), esta beca permite costear la totalidad del viaje de intercambio.</li>
+        <li><strong>Work &amp; Travel-USA</strong> — Opciones de trabajo de verano remunerado. Duración: 3 meses de trabajo, 1 mes de viaje.</li>
+        <li><strong>Camp USA</strong> — Trabajo remunerado en un campamento (general o en un área específica, ej. deportes, sistemas, otros).</li>
+        <li><strong>CareerTraining USA</strong> — Trabajo remunerado en una empresa.</li>
+        <li><strong>Voluntario Global</strong> — Participa en proyectos sociales en ONG's, escuelas o fundaciones, vinculados a los ODS de la ONU.</li>
+        <li><strong>Ciudad Mundo y AISEC</strong> — Alianzas para intercambio cultural e intelectual.</li>
+      </ol>
+
+      <h2 class="section-title">Requisitos del proceso</h2>
+      <ol>
+        <li>TOEFL — En caso de irse a un país no-hispanoparlante.</li>
+        <li>Consultar las opciones disponibles para ti según tu carrera.</li>
+        <li>Firmar el consentimiento de estudiante y el consentimiento del apoderado.</li>
+        <li>Realizar el proceso de selección (entrevista oral y escrita) con Internacionalización UPB.</li>
+        <li>Seleccionar 3 universidades destino en el portal ISEP.</li>
+        <li>Preparar el dossier del estudiante para aplicar a la universidad y para la visa.</li>
+        <li>Aprobar las materias para convalidar a la vuelta con el jefe de carrera.</li>
+        <li>Aplicar para la visa y para el alojamiento.</li>
+        <li>Al retornar, presentar el certificado de notas de la universidad destino para convalidar las materias.</li>
+      </ol>
+    </section>
+
+    <!-- ESTUDIANTES INTERNACIONALES -->
+    <section id="intl-estudiantes">
+      <h1 class="page-title">/internacionalizacion/estudiantes-internacionales <span class="route">/estudiantes-internacionales</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Internacionalización (breadcrumb)</li>
+        <li>Estudiantes internacionales</li>
+      </ol>
+
+      <h2 class="section-title">Sección Estudia en Bolivia</h2>
+      <ol>
+        <li>Estudia en Bolivia</li>
+        <li>Vive una experiencia internacional en la UPB. Descubre programas académicos, intercambios y experiencias culturales en nuestros campus de Cochabamba, La Paz y Santa Cruz.</li>
+      </ol>
+
+      <h2 class="section-title">Sección ¿Por qué la UPB?</h2>
+      <ol>
+        <li>¿Por qué la UPB?</li>
+        <li>Reconocida como la mejor universidad privada de Bolivia y con 4 estrellas en el QS Stars, la UPB ofrece excelencia académica, 20 centros de investigación y tres campus a nivel nacional, brindando una experiencia universitaria de calidad en un entorno innovador y multicultural.</li>
+        <li>Ver acreditaciones</li>
+      </ol>
+
+      <h2 class="section-title">Sección Actualmente ofrecemos</h2>
+      <ol>
+        <li>Actualmente ofrecemos:</li>
+        <li>100 Becas LATAM — 100 becas para los mejores talentos de Latinoamérica. Estudia en la UPB con financiamiento de hasta el 100%. — Conocer más</li>
+        <li>Programas de intercambio — Impulsa tu perfil profesional con experiencia laboral en el extranjero. — Conocer más</li>
+      </ol>
+
+      <h2 class="section-title">Sección Conoce Bolivia</h2>
+      <ol>
+        <li>Conoce Bolivia</li>
+        <li>En 2017, Bolivia ganó el premio de Destino Cultural Líder Mundial, el Destino Verde Líder de Sudamérica y el Destino Cultural Líder de Sudamérica, otorgado por los World Travel Awards.</li>
+        <li>Bolivia es un país:</li>
+        <li><strong>Rico en cultura</strong> — Con el 62% de la población de ascendencia indígena, Bolivia reconoce 36 naciones nativas diferentes, con sus propios idiomas, trajes y tradiciones.</li>
+        <li><strong>Biodiverso</strong> — Bolivia alberga el 40% de la biodiversidad y el 17% de su territorio está protegido.</li>
+        <li><strong>Accesible</strong> — Bolivia es un país económicamente accesible de visitar, desde el bajo costo del transporte público hasta la variada y exquisita comida que se encuentra en cada uno de los departamentos.</li>
+        <li><strong>Seguro</strong> — Según los turistas, Bolivia es uno de los países más pacíficos, seguros y hospitalarios de América Latina.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Programas cortos para internacionales</h2>
+      <ol>
+        <li><strong>Bolivian Arts + Creative Industries</strong> — Cursos centrados en descubrir las artes y culturas de Bolivia, desde una perspectiva histórica, social y humana. Impartidos por artistas locales, académicos de la UPB y expertos involucrados en las industrias creativas. Programa de 2 semanas de duración, íntegramente en inglés.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Conoce los campus</h2>
+      <ol>
+        <li>Conoce los campus</li>
+        <li>Campus Cochabamba — Explorar</li>
+        <li>Campus La Paz — Explorar</li>
+        <li>Campus Santa Cruz — Explorar</li>
+      </ol>
+    </section>
+
+    <!-- TITULACION PARALELA -->
+    <section id="intl-titulacion">
+      <h1 class="page-title">/internacionalizacion/titulacion-paralela <span class="route">/titulación-paralela</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Internacionalización (breadcrumb)</li>
+        <li>Titulación paralela y Pathway</li>
+      </ol>
+
+      <h2 class="section-title">Sección Expande tus Horizontes Académicos</h2>
+      <ol>
+        <li>Expande tus Horizontes Académicos</li>
+        <li>Amplía tu formación con programas de titulación paralela y pathway que conectan tu carrera con oportunidades internacionales.</li>
+        <li>En la UPB puedes complementar tu licenciatura con títulos de universidades de prestigio y fortalecer tu proyección global.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Programas de doble titulación</h2>
+      <ol>
+        <li>Programas de doble titulación</li>
+        <li>Obtén un segundo título internacional mientras estudias en la UPB. Fortalece tu perfil profesional con una formación reconocida globalmente y amplía tus oportunidades académicas y laborales.</li>
+        <li><strong>Titulación paralela con University of London LSE</strong> — Licenciatura en Bolivia y Reino Unido. Obtén un título del Reino Unido con reconocimiento global y altos estándares académicos. — Descargar Brochure — Visitar sitio</li>
+        <li><strong>Titulación paralela con PPA Business School</strong> — Licenciatura en Bolivia y Francia. Este programa está acreditado y aprobado según el Répertoire National des Certifications Professionnelles del gobierno francés. — Descargar Brochure — Visitar sitio</li>
+      </ol>
+
+      <h2 class="section-title">Sección Programas Pathway</h2>
+      <ol>
+        <li>Programas Pathway</li>
+        <li>Dirigido a estudiantes UPB de alto rendimiento en su último semestre. Este programa te permite continuar hacia un Master of Science en Francia y potenciar tu proyección académica y profesional internacional.</li>
+        <li><strong>Doble titulación con EU Business School</strong> — Licenciatura en Bolivia y continúa con una Maestría en Europa. El programa contempla 3.5 años en la UPB y 1 año en Europa, permitiéndote estudiar en ciudades como Munich, Ginebra o Barcelona. — Descargar Brochure — Visitar sitio</li>
+        <li><strong>MBS School of Business</strong> — Prestigiosa escuela de negocios en Francia que te conecta con una red global de líderes, ofreciendo formación de excelencia y una experiencia académica transformadora en Europa. — Descargar Brochure — Visitar sitio</li>
+        <li><strong>Licenciatura y Maestría Integrada con Aberystwyth University</strong> — Primer programa integrado UPB–Aberystwyth en Gales, UK. Combina tu licenciatura en Bolivia con una maestría en Europa en áreas como Ingeniería, Inteligencia Artificial, Ciencia de Datos, Medio Ambiente y más. — Descargar Brochure — Visitar sitio</li>
+      </ol>
+
+      <h2 class="section-title">Programa específico: University of London</h2>
+      <ol>
+        <li>El programa de titulación paralela está dirigido a los estudiantes de las carreras de Economía e Ing. Financiera.</li>
+        <li>Los programas correspondientes en UoL son BSc in Economics y BSc in Banking and Finance.</li>
+        <li>Si perteneces a las carreras de Economía, Ingeniería Financiera, Ingeniería Comercial o Administración de Empresas, no te puedes perder esta oportunidad para estudiar al mismo tiempo en una de las mejores universidades del Reino Unido.</li>
+      </ol>
+    </section>
+
+    <hr class="divider">
+
+    <!-- VINCULACION -->
+    <section id="vinculacion">
+      <h1 class="page-title">/vinculacion-profesional <span class="route">/vinculacion-profesional</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Vinculación profesional</li>
+        <li>A través de CONECTA UPB, facilitamos el acceso de nuestros estudiantes y graduados a oportunidades laborales</li>
+      </ol>
+
+      <h2 class="section-title">Sección Tu próxima oportunidad</h2>
+      <ol>
+        <li>Tu próxima oportunidad se encuentra aquí</li>
+        <li>Accede a ofertas laborales, conéctate con la red Alumni y desarrolla el perfil profesional que las empresas buscan.</li>
+        <li>Bolsa de trabajo — Conecta con empresas que buscan perfiles como el tuyo y accede a oportunidades laborales exclusivas para estudiantes y egresados UPB. — Conocer más</li>
+        <li>Asesorías profesionales — Fortalece tu perfil profesional con asesorías personalizadas y prepárate para ingresar al mercado laboral con seguridad y estrategia. — Conocer más</li>
+        <li>Red Alumni — La relación con la UPB continúa después de graduarte. Conecta con nuestra Red Alumni en más de 20 países e impulsa tu carrera profesional. — Conoce nuestra red</li>
+      </ol>
+
+      <h2 class="section-title">Banner</h2>
+      <ol>
+        <li>5 ESTRELLAS EN EMPLEABILIDAD POR QS STARS RATING SYSTEM</li>
+        <li>MÁS DE 5000 CONECTADOS EN NUESTRA RED DE CONTACTOS</li>
+        <li>#1 REPUTACIÓN DE EMPLEADORES DE BOLIVIA</li>
+      </ol>
+
+      <h2 class="section-title">Sección Revista</h2>
+      <ol>
+        <li>Historias que inspiran, liderazgo que transforma</li>
+        <li>Compartimos historias de éxito, experiencias inspiradoras y casos de impacto que motivan a nuestra comunidad.</li>
+        <li>Ir a la revista</li>
+      </ol>
+    </section>
+
+    <!-- ASESORIAS -->
+    <section id="vinc-asesorias">
+      <h1 class="page-title">/vinculacion-profesional/asesorias-profesionales <span class="route">/asesorias-profesionales</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Vinculación Profesional (breadcrumb)</li>
+        <li>Asesorías Profesionales</li>
+        <li>Con nuestras asesorías, te ayudamos a crear un perfil profesional atractivo que resalte tus habilidades y logros.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Servicios</h2>
+      <ol>
+        <li><strong>Coaching para CV y LinkedIn</strong></li>
+        <li>Creación y optimización de tu CV y perfil de LinkedIn.</li>
+        <li>Identificación y desarrollo de habilidades blandas.</li>
+        <li>Búsqueda de oportunidades de pasantía y adaptación estratégica de tu CV.</li>
+        <li><strong>Entrenamiento de entrevista laboral</strong></li>
+        <li>Asesoría en imagen profesional y vocabulario laboral.</li>
+        <li>Simulación de entrevistas con técnicas de comunicación asertiva.</li>
+        <li>Manejo del estrés y ansiedad durante entrevistas.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Contactos por campus</h2>
+      <ol>
+        <li>Contactos por campus</li>
+        <li>Santa Cruz — Donad Ribera — donaldribera@upb.edu — +591 77390026 — Contactar</li>
+        <li>La Paz — Martina Fiori — martinafiori@upb.edu — +591 71733840 — Contactar</li>
+        <li>Cochabamba — Mauricio Orellana — mauricioorellana@upb.edu — +591 72299674 — Contactar</li>
+      </ol>
+    </section>
+
+    <!-- ALUMNI -->
+    <section id="vinc-alumni">
+      <h1 class="page-title">/vinculacion-profesional/alumni <span class="route">/alumni</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Vinculación Profesional (breadcrumb)</li>
+        <li>Alumni</li>
+        <li>Forma parte de una red activa que impulsa oportunidades, genera alianzas y abre nuevas puertas profesionales.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Beneficios</h2>
+      <ol>
+        <li>Eventos exclusivos — Foros empresariales, encuentros de networking y cenas de gala.</li>
+        <li>Beneficios académicos — Descuentos especiales en postgrados y diplomados.</li>
+        <li>Conexión global — Una comunidad que te acompaña a lo largo de tu carrera.</li>
+        <li>Únete a la Red Conecta</li>
+      </ol>
+
+      <h2 class="section-title">Sección Revista Conecta</h2>
+      <ol>
+        <li>Revista Conecta</li>
+        <li>Historias que inspiran: conoce los logros, experiencias y trayectorias de graduados que dejan huella en sus áreas.</li>
+        <li>Ver primera Edición</li>
+      </ol>
+
+      <h2 class="section-title">Sección Contacto</h2>
+      <ol>
+        <li>Contacto</li>
+        <li>Nacional — Conecta — conecta@upb.edu — 71733840 — Contactar</li>
+      </ol>
+    </section>
+
+    <hr class="divider">
+
+    <!-- INVESTIGACION -->
+    <section id="investigacion">
+      <h1 class="page-title">/investigacion <span class="route">/investigacion</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Investigación</li>
+        <li>Innovando para transformar el mundo a través de la investigación</li>
+      </ol>
+
+      <h2 class="section-title">Sección estadísticas</h2>
+      <ol>
+        <li>Publicaciones en Scopus hasta 2026</li>
+        <li>Proyectos ejecutados con financiamiento externo hasta 2025</li>
+        <li>Centros de investigación</li>
+      </ol>
+
+      <h2 class="section-title">Sección Conoce más</h2>
+      <ol>
+        <li>Conoce más</li>
+        <li><strong>Unidades de Investigación</strong> — Las Unidades de Investigación, dependientes del Vicerrectorado de Investigación de la UPB, impulsan la generación de conocimiento estratégico y de interés social para contribuir al desarrollo del país. — Ver todas</li>
+        <li><strong>Publicaciones</strong> — Conoce más sobre la revista de investigaciones y el sello editorial de la Universidad, dedicados a la divulgación de obras académicas, científicas y culturales, reafirmando la excelencia académica y el compromiso institucional con la sociedad. — Ver todas</li>
+        <li><strong>Comité de Ética y Transparencia</strong> — El Comité de Ética y Transparencia (CET) es una instancia asesora que vigila y regula el cumplimiento de principios de ética y transparencia en la investigación de la UPB. — Conocer más</li>
+      </ol>
+    </section>
+
+    <!-- UNIDADES DE INVESTIGACION -->
+    <section id="inv-unidades">
+      <h1 class="page-title">/investigacion/unidades-de-investigacion <span class="route">/unidades-de-investigacion</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Investigación (breadcrumb)</li>
+        <li>Unidades de Investigación</li>
+      </ol>
+
+      <h2 class="section-title">Listado de unidades (20)</h2>
+      <ol>
+        <li>Centro de Investigaciones en Procesos Industriales</li>
+        <li>Centro de Investigaciones Ópticas y Energías</li>
+        <li>Centro de Investigaciones en Nuevas Tecnologías Informáticas</li>
+        <li>Centro de Investigaciones en Ingeniería Civil y Ambiental</li>
+        <li>Centro de Investigaciones en Arquitectura y Urbanismo (CIAU)</li>
+        <li>Centro de Innovación en Tecnologías de Información para Educación y Empresas</li>
+        <li>Centro de Investigaciones Fitoquímicas</li>
+        <li>Instituto de Inteligencia Computacional</li>
+        <li>Laboratorio de Radiocomunicaciones</li>
+        <li>Laboratorio de Innovación Tecnológica Industrial y Robótica</li>
+        <li>Centro de Control y Monitoreo de Satélites</li>
+        <li>Centro de Operaciones Logísticas</li>
+        <li>Centro de Investigaciones en Biotecnología</li>
+        <li>Laboratorio de Energías Alternativas</li>
+        <li>Centro de Investigaciones Económicas y Empresariales</li>
+        <li>Centro de Generación de Información y Estadística</li>
+        <li>Centro de Investigación e Innovación en Finanzas</li>
+        <li>Centro de Investigación en Comunicación y Humanidades</li>
+        <li>Laboratorio de Economía Experimental</li>
+        <li>Centro de Investigaciones Jurídicas</li>
+      </ol>
+
+      <h2 class="section-title">Detalle del CIAU (ejemplo extraído del sitio legacy)</h2>
+      <p>El Centro de Investigaciones en Arquitectura y Urbanismo (CIAU) fue creado con los siguientes objetivos:</p>
+      <ol>
+        <li>Implementar, desarrollar, ejecutar y consolidar proyectos de investigación en las áreas de Arquitectura y el Urbanismo.</li>
+        <li>Realizar estudios de carácter técnico-científico para apoyar a solventar las necesidades de la región y el país en áreas sensibles como:</li>
+        <li><strong>1) Arquitectura y diseño:</strong> Teoría de la arquitectónica y el diseño, evolución de la arquitectura en Bolivia, transformaciones en la arquitectura, representación y modelado.</li>
+        <li><strong>2) Hábitat y vivienda:</strong> La vivienda en Bolivia, la vivienda social, asentamientos informales, políticas habitacionales, financiación de la vivienda.</li>
+        <li><strong>3) Desarrollo urbano y territorial:</strong> Teorías e historia de lo urbano y la ciudad, procesos de planificación urbana y territorial, mercados inmobiliarios y financiación urbana, diferenciación socioespacial, movilidad urbana y transporte, espacio público y cultura ciudadana, sistemas de información territorial.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Colaboradores internacionales</h2>
+      <ol>
+        <li>Colaboradores internacionales</li>
+        <li>Sustainable Development Solutions Network</li>
+        <li>Visitar sitio</li>
+      </ol>
+    </section>
+
+    <hr class="divider">
+
+    <!-- CAMPUS -->
+    <section id="campus">
+      <h1 class="page-title">/campus <span class="route">/campus</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Campus</li>
+        <li>Arquitectura que inspira, entornos que transforman</li>
+      </ol>
+
+      <h2 class="section-title">Sección Tres ciudades, una experiencia UPB</h2>
+      <ol>
+        <li>Tres ciudades, una experiencia UPB</li>
+        <li>Campus Cochabamba — Explorar</li>
+        <li>Campus La Paz — Explorar</li>
+        <li>Campus Santa Cruz — Explorar</li>
+      </ol>
+    </section>
+
+    <!-- CAMPUS COCHABAMBA -->
+    <section id="campus-cbba">
+      <h1 class="page-title">/campus/cochabamba <span class="route">/campus/cochabamba</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Campus (breadcrumb)</li>
+        <li>Julio León Prado - Cochabamba</li>
+      </ol>
+
+      <h2 class="section-title">Sección Infraestructura para la excelencia</h2>
+      <ol>
+        <li>Infraestructura para la excelencia</li>
+        <li>Conoce los espacios diseñados para investigar, experimentar y potenciar tu talento.</li>
+        <li>Infraestructura académica</li>
+        <li>Biblioteca</li>
+        <li>Laboratorios</li>
+        <li>Aulas</li>
+        <li>Infraestructura deportiva</li>
+      </ol>
+
+      <h2 class="section-title">Sección Vida en el campus</h2>
+      <ol>
+        <li>Vida en el campus</li>
+        <li>Conoce los espacios diseñados para estudiar, conectar y disfrutar.</li>
+        <li>Áreas verdes</li>
+        <li>Salas de estudio</li>
+        <li>Espacios de descanso</li>
+        <li>Auditorio principal</li>
+        <li>Centro de eventos</li>
+      </ol>
+
+      <h2 class="section-title">Sección Ubicación del campus</h2>
+      <ol>
+        <li>Ubicación del campus</li>
+      </ol>
+    </section>
+
+    <!-- CAMPUS LA PAZ -->
+    <section id="campus-lp">
+      <h1 class="page-title">/campus/la-paz <span class="route">/campus/la-paz</span></h1>
+      <div class="note">
+        <span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span> <strong>Estructura idéntica al campus de Cochabamba</strong> (hero, infraestructura, vida en el campus, ubicación). El único cambio es el nombre del campus en el hero: <strong>"Fernando Illanes de la Riva - La Paz"</strong>.
+      </div>
+
+      <h2 class="section-title">Contenido descriptivo (extraído del sitio)</h2>
+      <ol>
+        <li>El Campus La Paz de la UPB abrió sus puertas el año 2002 con las carreras de la Facultad de Ciencias Empresariales y Derecho.</li>
+        <li>En una primera etapa la UPB en La Paz se localizó en dos pisos de un edificio en la zona de Obrajes.</li>
+        <li>El 2006 la UPB se trasladó a instalaciones en la zona de la Florida.</li>
+        <li>El año 2007 comenzó operaciones en el nuevo Campus, situado en la zona de Kañuma a 6 Km de la zona Sur de la ciudad de La Paz.</li>
+        <li>En la actualidad la UPB ofrece en La Paz, carreras de la Facultad de Ciencias Empresariales y Derecho (FACED) y la Facultad de Ingenierías y Arquitectura (FIA).</li>
+        <li>El Campus de la UPB cuenta con toda la infraestructura necesaria, no sólo para las actividades académicas, sino también para el desarrollo de actividades culturales y deportivas.</li>
+        <li>Ven y se parte de la UPB.</li>
+      </ol>
+    </section>
+
+    <!-- CAMPUS SANTA CRUZ -->
+    <section id="campus-sc">
+      <h1 class="page-title">/campus/santa-cruz <span class="route">/campus/santa-cruz</span></h1>
+      <div class="note">
+        <span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span> <strong>Estructura idéntica al campus de Cochabamba</strong>. El único cambio es el nombre del campus en el hero: <strong>"Santa Cruz"</strong>.
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- CONOCENOS -->
+    <section id="conocenos">
+      <h1 class="page-title">/conocenos <span class="route">/conocenos</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Conócenos</li>
+        <li>Descubre quiénes somos y nuestra trayectoria</li>
+      </ol>
+
+      <h2 class="section-title">Sección Historia y propósito</h2>
+      <ol>
+        <li>Historia y propósito</li>
+        <li>Más de 30 años de excelencia académica y liderazgo</li>
+        <li>10 Octubre de 1992</li>
+        <li>Nuestra historia</li>
+        <li>La UPB fue fundada en 1992 como respuesta a la crisis económica e institucional que vivía Bolivia desde la década de 1980. Impulsada por el empresariado, la UPB se orienta a la formación de profesionales y emprendedores comprometidos con el desarrollo del país, con un fuerte énfasis en la excelencia académica, la investigación y la innovación.</li>
+        <li>La universidad ha logrado reconocimiento nacional e internacional, destacándose como la mejor universidad privada de Bolivia y adaptándose a los desafíos actuales mediante un modelo académico multimodal. Estos logros reflejan el liderazgo institucional y el respaldo del sector empresarial organizado.</li>
+        <li><strong>Filosofía</strong> — Nos comprometemos con la excelencia académica, la formación profesional y el desarrollo de nuestros estudiantes. Nuestra visión es ser la mejor universidad a nivel nacional y un referente en América Latina. — Leer más</li>
+        <li><strong>RSU</strong> — A través del Programa de RSU de la UPB, renovamos nuestro compromiso social y generamos un impacto positivo y ético en la sociedad. Con enfoque en los estudiantil, administración y académico y en investigación, abarcando áreas como Medio Ambiente, Social, Comunidad y Familia UPB. — Leer más</li>
+      </ol>
+
+      <h2 class="section-title">Sección Estructura institucional</h2>
+      <ol>
+        <li>Estructura institucional</li>
+        <li>Conoce a los profesionales que forman parte de nuestra institución</li>
+        <li><strong>Directorio</strong> — La UPB fue fundada por empresarios bolivianos con visión de futuro que buscaban mejorar la educación superior en el país. Su objetivo era formar profesionales capacitados y fomentar el emprendimiento e innovación en Bolivia. — Leer más</li>
+        <li><strong>Consejo de asesores internacionales</strong> — El Consejo de Asesores Internacionales reúne expertos globales que aportan visión estratégica para fortalecer la calidad académica y la proyección internacional de la UPB. — Leer más</li>
+        <li><strong>Gobierno universitario</strong> — Contamos con una estructura sólida de órganos ejecutivos que nos permite llevar a cabo una gestión efectiva y brindar una educación de calidad. Te presentamos a nuestros principales actores. — Leer más</li>
+        <li><strong>Profesorado</strong> — Conoce a nuestro equipo docente, profesionales con amplia experiencia académica y trayectoria en sus áreas. Su enfoque práctico e innovador garantiza una formación de calidad, alineada con las exigencias del mercado y el desarrollo profesional de nuestros estudiantes. — Leer más</li>
+        <li><strong>Acreditaciones y Rankings</strong> — Conoce nuestras acreditaciones internacionales que respaldan la calidad académica. — Leer más</li>
+      </ol>
+
+      <h2 class="section-title">Sección Recursos y documentos</h2>
+      <ol>
+        <li>Recursos y documentos</li>
+        <li><strong>Estatutos y reglamentos</strong> — Conoce los estatutos y reglamentos que rigen nuestra universidad. En esta sección, encontrarás las normas que aseguran una convivencia armoniosa, respeto mutuo y excelencia en el desempeño académico y administrativo. — Leer más</li>
+        <li><strong>Descargo de responsabilidades</strong> — Conoce nuestras políticas de privacidad y protección de datos. Este apartado explica cómo se resguarda tu información así como las medidas de seguridad que se aplican en las plataformas digitales. — Leer más</li>
+      </ol>
+    </section>
+
+    <!-- FILOSOFIA -->
+    <section id="con-filosofia">
+      <h1 class="page-title">/conocenos/filosofia <span class="route">/filosofia</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Conócenos (breadcrumb)</li>
+        <li>Filosofía</li>
+        <li>Nos comprometemos con la excelencia académica, la formación profesional y el desarrollo de nuestros estudiantes.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Misión</h2>
+      <p><strong>Misión:</strong></p>
+      <div class="quote">"Crear, adaptar y utilizar conocimiento mediante la investigación, transmitirlo en procesos de enseñanza-aprendizaje y difundirlo al entorno mediante procesos de extensión universitaria. Nos caracterizamos por el compromiso con la excelencia académica, la calidad de gestión, la ética, el desarrollo sostenible, la competitividad y la libre empresa. Todas nuestras actividades están orientadas a satisfacer las necesidades del Sector Empresarial y de la Sociedad, dando énfasis a la formación de líderes emprendedores comprometidos con el desarrollo del país, capaces de identificar y aprovechar las potencialidades de Bolivia."</div>
+
+      <h2 class="section-title">Sección Visión</h2>
+      <p><strong>Visión:</strong></p>
+      <div class="quote">"Ser la mejor universidad de ámbito nacional, que sea referente en América Latina."</div>
+
+      <h2 class="section-title">Sección Principios y Políticas</h2>
+      <ol>
+        <li>Principios y Políticas:</li>
+        <li>La UPB se constituye en una institución sin fines de lucro.</li>
+        <li>Dedicación total a la formación de nuestros profesionales.</li>
+        <li>Selección rigurosa de los mejores estudiantes para obtener resultados de excelencia.</li>
+        <li>Orientación plena hacia el desarrollo del estudiante como principal valor de formación integral.</li>
+        <li>Recursos humanos, rigurosamente seleccionados, orientados a producir resultados de calidad y a hacer las cosas bien desde la primera vez.</li>
+        <li>Promover los principios y valores de la libre empresa y la libre iniciativa.</li>
+        <li>Formación integral del individuo basada en el respeto por los valores éticos y respeto por la ley como premisas de su permanente actuar.</li>
+        <li>Respeto por los valores histórico-culturales, ecológicos, sociales, libertad de culto y pensamiento.</li>
+        <li>Promover la diversidad cultural y el pluralismo social e internacional.</li>
+        <li>Respetar el sistema de libertad política y económica que sustente los valores de libre iniciativa, al mismo tiempo, no permite el proselitismo y actividad política dentro y a nombre de la universidad.</li>
+        <li>Profesionalismo, respeto, amistad y confianza en todas las interacciones humanas.</li>
+        <li>Orientación y adaptación de la tecnología para el beneficio humano.</li>
+        <li>Conducta y compromiso permanente a la búsqueda de la excelencia en todo orden.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Modelo Académico</h2>
+      <ol>
+        <li>Modelo Académico:</li>
+        <li>El modelo académico aplicado en la UPB se denomina "Modelo Académico Basado en el Desempeño Profesional". Este modelo fue diseñado como respuesta a las necesidades de formación profesional que se necesitan en el país y que fueron identificadas por el empresariado boliviano.</li>
+        <li>El modelo responde a un entorno altamente exigente de profesionales capacitados para atender rápidamente a los retos que el país enfrenta en estos tiempos de globalización.</li>
+        <li>El Modelo Académico Basado en el Desempeño Profesional de la UPB es un modelo académico universitario que organiza el proceso educativo en tres dimensiones: Desarrollo de Competencias Profesionales, Formación para el Desempeño Profesional y el Proceso de Enseñanza-Aprendizaje.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Política y Objetivos de Calidad</h2>
+      <ol>
+        <li>Política y Objetivos de Calidad</li>
+        <li><strong>Política de Calidad</strong></li>
+        <li>La Política de Calidad de la UPB, compromete el aseguramiento de la calidad y la mejora continua de los procesos de formación profesional en pre y postgrado, procesos de investigación y procesos de extensión universitaria, cumpliendo así, con los requerimientos, necesidades y expectativas de los clientes internos y externos, mediante el establecimiento de un Sistema de Gestión de la Calidad basado en la Norma ISO 9001:2015.</li>
+        <li>El Manual de Calidad y la información documentada son los instrumentos que permiten la revisión y mejoramiento continuo de los procesos de operación en todos los niveles de la administración universitaria. Cada uno de los miembros de la UPB, está involucrado y es responsable del desarrollo del Sistema de Gestión de Calidad, en el contexto de la Misión, Visión y Principios Institucionales que guían el accionar de la UPB.</li>
+        <li><strong>Objetivos de Calidad</strong></li>
+        <li>La alta dirección de la UPB establece sus objetivos de la calidad (en una reunión del Comité de Calidad), incluyendo los objetivos necesarios para cumplir los requisitos del servicio; además asegura que los objetivos se establecen en las funciones y niveles pertinentes dentro de la universidad.</li>
+        <li>Garantiza a estudiantes la equidad en el acceso a objetivos medibles y coherentes con la política de la calidad, los cuales son los declarados en el Cuadro de Mando Integral de la universidad. Estos objetivos, se pueden resumir a través de las siguientes líneas de acción:</li>
+        <li>Afianzar la excelencia académica incorporando tecnologías de la información y comunicación para mejorar la calidad en todas las actividades universitarias.</li>
+        <li>Crecer de manera equilibrada alcanzando cobertura nacional.</li>
+        <li>Garantizar la sostenibilidad institucional de la UPB.</li>
+      </ol>
+    </section>
+
+    <!-- RSU -->
+    <section id="con-rsu">
+      <h1 class="page-title">/conocenos/rsu <span class="route">/rsu</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>RSU</li>
+        <li>Renovamos nuestro compromiso social generando impacto positivo y ético en la sociedad</li>
+      </ol>
+
+      <h2 class="section-title">Sección Responsabilidad Social Universitaria</h2>
+      <ol>
+        <li>Responsabilidad Social Universitaria</li>
+        <li>En la UPB, la Responsabilidad Social Universitaria es un compromiso institucional: la forma en que entendemos nuestro rol en la sociedad.</li>
+        <li>No es una acción aislada: está presente en cómo formamos a nuestros estudiantes, en la investigación que impulsamos, en la gestión de nuestros tres campus y en la transparencia de nuestros avances.</li>
+        <li>Este enfoque se alinea con marcos internacionales de educación superior comprometida con los grandes desafíos contemporáneos, donde los estudiantes desarrollan capacidades para generar valor sostenible e incorporar la responsabilidad global en su vida profesional.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Áreas de acción</h2>
+      <ol>
+        <li>Áreas de acción</li>
+        <li><strong>Académica</strong> — Cursos integrados en liderazgo, ética, innovación y sostenibilidad. Formación transversal en todas las carreras. Evaluación del impacto económico, social y ambiental en el proyecto final.</li>
+        <li><strong>Investigación</strong> — Proyectos en medio ambiente, energía, innovación y desarrollo. Enfoque en soluciones aplicadas. Vinculación entre academia, sector productivo y sociedad.</li>
+        <li><strong>Bienestar y voluntariado</strong> — Programas de voluntariado. Proyectos con comunidades. Compromiso social, liderazgo y sensibilidad frente a desafíos del entorno.</li>
+        <li><strong>Infraestructura</strong> — Sistemas de energía solar en los 3 campus (más de 300 kWp instalados). Transición hacia energías renovables. Campus 100% libres de humo.</li>
+        <li><strong>Colaboración con SDSN</strong> — Sede de SDSN Bolivia, red impulsada por Naciones Unidas. Programas en desarrollo sostenible. Investigación y formación especializada.</li>
+        <li><strong>Políticas RSU</strong> — Política de Gestión Responsable y sostenibilidad. Integración institucional de sostenibilidad. Enfoque ético en decisiones orientadas hacia los ODS.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Compromisos internacionales</h2>
+      <ol>
+        <li>Compromisos internacionales</li>
+        <li>Iniciativas globales a las que la UPB está adherida:</li>
+        <li>La UPB comunica sus avances en sostenibilidad mediante reportes internacionales. Como signataria de PRME (Principles for Responsible Management Education), presenta informes SIP que reflejan la implementación de educación responsable. Asimismo, como participante del Pacto Mundial desde 2006, reporta sus acciones mediante informes COE (Communication on Engagement, UN Global Compact), alineando su gestión con estándares globales en derechos humanos, medio ambiente, trabajo y transparencia.</li>
+        <li>Reporte SIP 2023-2024</li>
+        <li>Reporte 2024-2025</li>
+        <li>Reporte COE 2023</li>
+        <li>Reporte COE 2025</li>
+      </ol>
+    </section>
+
+    <!-- ACREDITACIONES -->
+    <section id="con-acreditaciones">
+      <h1 class="page-title">/conocenos/acreditaciones <span class="route">/acreditaciones</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Conócenos (breadcrumb)</li>
+        <li>Acreditaciones y Rankings</li>
+        <li>Acreditaciones y membresías internacionales que respaldan la calidad académica de la UPB</li>
+      </ol>
+
+      <h2 class="section-title">Sección Rankings</h2>
+      <ol>
+        <li>Rankings:</li>
+        <li><strong>QS Stars Rating System</strong> — La UPB es la única universidad en Bolivia con 4 estrellas como institución y 5 estrellas en las áreas de Enseñanza, Empleabilidad y Aprendizaje en Línea, además es evaluada en internacionalización, investigación e infraestructura, validando su calidad integral y competitividad en el contexto académico nacional e internacional. — Ver más</li>
+        <li><strong>QS Latin America University Rankings</strong> — La UPB se posiciona como la mejor universidad privada de Bolivia en el QS University Rankings Latin America. Este reconocimiento evalúa indicadores como reputación académica, empleabilidad de graduados, internacionalización y producción científica, fortaleciendo el posicionamiento institucional y el valor diferencial del título UPB en Bolivia y en el mercado regional.</li>
+        <li><strong>QS World University Rankings – Business Programs</strong> — Los programas de postgrado en negocios de la UPB han sido reconocidos en rankings internacionales de QS, destacando su calidad académica, enfoque práctico y proyección global. Estos resultados reflejan la competitividad de la universidad en la formación de profesionales en áreas clave de gestión y finanzas. — Ver más</li>
+        <li><strong>América Economía – Ranking MBA Latinoamérica</strong> — El MBA de la UPB, programa de postgrado orientado a la formación de líderes y directivos, se ubica entre los 10 mejores de Latinoamérica, además de ser el cuarto mejor en calidad académica, evaluando excelencia, internacionalización, retorno de inversión y red de contactos. Este reconocimiento potencia la competitividad del programa y abre mayores oportunidades profesionales de impacto regional a los estudiantes.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Acreditaciones y Membresías</h2>
+      <ol>
+        <li>Acreditaciones y Membresías</li>
+        <li><strong>BGA – Business Graduates Association</strong> — La UPB es la única universidad en Bolivia que cuenta con esta acreditación internacional, reflejo de su compromiso con la excelencia académica, la ética, la sostenibilidad y la mejora continua. Evalúa la calidad de la enseñanza, gobernanza, empleabilidad y el impacto social, fortaleciendo la reputación de la UPB y su proyección internacional.</li>
+        <li><strong>MERCOSUR – Sistema ARCU-SUR</strong> — La UPB posee la acreditación ARCU-SUR, que respalda sus programas de pregrado y refleja su compromiso con la calidad académica regional y la movilidad profesional. Se evalúa currículo, cuerpo docente, infraestructura, investigación aplicada y procesos de autoevaluación, garantizando el reconocimiento de nuestros graduados en el MERCOSUR y facilitando su movilidad académica y laboral.</li>
+        <li><strong>AMBA – Association of MBAs</strong> — La UPB es miembro de AMBA, organización internacional que respalda programas MBA de primera. Evalúa calidad curricular, admisiones, facultad, internacionalización, gobernanza académica y empleabilidad, asegurando que los estudiantes accedan a una formación de alto nivel, con estándares internacionales y mayores oportunidades profesionales.</li>
+        <li><strong>AACSB – Association to Advance Collegiate Schools of Business</strong> — La UPB es miembro de AACSB, organización internacional que respalda la excelencia académica e innovación en escuelas de negocios. Valora estrategia, recursos, investigación, facultad, currículo e impacto social, asegurando a los estudiantes una formación de alto nivel con estándares globales.</li>
+        <li><strong>EFMD Accredited – EFMD Programme Accreditation</strong> — La UPB es miembro de EFMD, que respalda la calidad e internacionalización de programas clave (Bachelor, Master, MBA, DBA). Valora diseño curricular, resultados de aprendizaje, experiencia estudiantil, cuerpo docente, empleabilidad e internacionalización, garantizando a los estudiantes formación de primer nivel, prestigio académico y mayores oportunidades profesionales.</li>
+        <li><strong>PRME – Principles for Responsible Management Education</strong> — La UPB es miembro de PRME, iniciativa internacional de Naciones Unidas que respalda el compromiso con sostenibilidad y educación responsable. Evalúa valores institucionales, enseñanza ética, investigación, alianzas y prácticas institucionales, asegurando a los estudiantes formación con enfoque responsable, ética, inclusión y conciencia social, además de fortalecer la reputación institucional de la universidad.</li>
+        <li><strong>LACCEI – Latin American and Caribbean Consortium of Engineering Institutions</strong> — La UPB es miembro de LACCEI, organización internacional que respalda la calidad académica en ingeniería y promueve la innovación, la investigación aplicada y la vinculación con la industria. Analiza la calidad académica en ingeniería, la investigación aplicada y la vinculación internacional, brindando a los estudiantes acceso a redes globales, movilidad académica y experiencias formativas del máximo nivel.</li>
+        <li><strong>BALAS – Business Association of Latin American Studies</strong> — La UPB es miembro de BALAS, asociación académica internacional especializada en estudios de negocios y economía en América Latina y el Caribe. Esta membresía impulsa la participación en redes académicas, congresos y espacios de intercambio, fortaleciendo la investigación, el análisis de casos y la producción académica.</li>
+        <li><strong>CLADEA – Consejo Latinoamericano de Escuelas de Administración</strong> — La UPB es miembro de CLADEA, red internacional de escuelas y organizaciones dedicadas a la docencia y la investigación en administración. Esta membresía respalda la calidad institucional y fomenta la cooperación académica, fortaleciendo la investigación, la movilidad académica y la internacionalización, y brindando a estudiantes y docentes acceso a redes de excelencia en América Latina.</li>
+        <li><strong>UN Global Compact</strong> — La UPB es miembro de UN Global Compact, iniciativa de las Naciones Unidas que respalda su compromiso con los derechos humanos, el trabajo responsable, el cuidado del medio ambiente y la anticorrupción. Esta membresía evalúa el avance institucional mediante reportes de progreso, fortaleciendo una gestión ética y sostenible que impacta directamente en la formación de profesionales con valores, responsabilidad social y alineación a los Objetivos de Desarrollo Sostenible.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Certificaciones</h2>
+      <ol>
+        <li>Certificaciones:</li>
+        <li><strong>ISO 9001:2015 – Gestión de la Calidad</strong> — La UPB cuenta con la certificación ISO 9001:2015, que respalda sus sistemas de gestión de calidad y refleja su compromiso con la eficiencia, la mejora continua y la orientación al estudiante. Reconoce consistencia operativa, gestión de riesgos, documentación y procesos internos, garantizando una experiencia educativa confiable, organizada y de alto nivel.</li>
+        <li><strong>ISO 21001:2018 – Gestión para Organizaciones Educativas</strong> — La UPB posee la certificación ISO 21001:2018, que valida su enfoque en efectividad pedagógica y aprendizaje, reflejo de su compromiso con la educación de calidad. Evalúa diseño curricular, participación de la comunidad, inclusión, accesibilidad y apoyo a estudiantes, asegurando una formación centrada en el aprendizaje y la excelencia académica.</li>
+      </ol>
+    </section>
+
+    <!-- DIRECTORIO -->
+    <section id="con-directorio">
+      <h1 class="page-title">/conocenos/directorio <span class="route">/directorio</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Conócenos (breadcrumb)</li>
+        <li>Directorio</li>
+        <li>El Directorio de la UPB toma decisiones clave para el progreso de la universidad. Su responsabilidad incluye establecer estrategias, nombrar al Rector y definir políticas generales.</li>
+      </ol>
+
+      <h2 class="section-title">Miembros del Directorio</h2>
+      <ol>
+        <li>Ing. Fernando Campero Prudencio — Presidente - Presidente Comité Ejecutivo - Presidente Comisión de Gobernanza</li>
+        <li>Dr. Luis Enrique García Rodriguez — Vicepresidente - Presidente Comisión de Desarrollo y Captación de Recursos</li>
+        <li>Mgr. Rodrigo León Montero — Tesorero - Presidente Comisión Finanzas</li>
+        <li>Ing. Julio León Prado — PAST PRESIDENTE</li>
+        <li>Lic. Juan Carlos Orsini Puente — Director Titular - Presidente de Comisión de experiencia universitaria</li>
+        <li>Ing. Cristóbal Roda Vaca — Director Titular - Presidente Comisión de Marketing y Posicionamiento de Imagen</li>
+        <li>Mgr. Ricardo Anglarill Serrate — Director Titular - Presidente Comisión Planificación</li>
+        <li>Lic. Enrique Herrera Soria — Director Titular - Presidente Comisión Académica</li>
+        <li>Lic. Daniela Pardo-Valle Calderón — Directora Titular</li>
+        <li>Lic. Eduardo Capriles Tejada — Director Titular</li>
+        <li>Mgr. Rodolfo Adler Yañez — Director Titular</li>
+        <li>Ing. Julio Vargas León — Director Titular</li>
+        <li>Ing. Patricia Reznicek Falkenstein — Directora Titular</li>
+        <li>Mgr. Juan Carlos Sánchez Valda — Director Titular</li>
+        <li>Mgr. José María Linares — Director Titular</li>
+        <li>Ing. Edgar Heredia Humérez — Director Honorario</li>
+      </ol>
+    </section>
+
+    <!-- GOBIERNO UNIVERSITARIO -->
+    <section id="con-gobierno">
+      <h1 class="page-title">/conocenos/gobierno-universitario <span class="route">/gobierno-universitario</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Conócenos (breadcrumb)</li>
+        <li>Gobierno Universitario</li>
+        <li>Contamos con una estructura sólida de órganos ejecutivos que nos permite llevar a cabo una gestión efectiva y brindar una educación de calidad. Te presentamos a nuestros principales actores.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Rector</h2>
+      <ol>
+        <li>Rector</li>
+        <li>Oscar Molina Tejerina, Ph.D. — Rector</li>
+      </ol>
+
+      <h2 class="section-title">Sección Asesores Principales de Rectorado</h2>
+      <ol>
+        <li>Asesores Principales de Rectorado</li>
+        <li>Mgr. Juan Pablo Zegada Arteaga — Secretario General y Director Legal</li>
+        <li>Alberto Sanjinés Unzueta, Ph.D. — Asesor Principal Académico del Rectorado</li>
+        <li>Mgr. Mauricio Antezana Villegas — Asesor Principal de Comunicación del Rectorado</li>
+      </ol>
+
+      <h2 class="section-title">Sección Vicerrectores</h2>
+      <ol>
+        <li>Vicerrectores</li>
+        <li>Oliver Saavedra Valeriano, Ph.D. — Vicerrector Campus J.L.P. - Cochabamba</li>
+        <li>Alejandro Vargas Sánchez, Ph.D. — Vicerrector Campus F.I.R. - La Paz</li>
+        <li>Carlos Foronda Rojas, Ph.D. — Vicerrector Campus Santa Cruz</li>
+      </ol>
+
+      <h2 class="section-title">Sección Decanos Académicos Nacionales</h2>
+      <ol>
+        <li>Decanos Académicos Nacionales</li>
+        <li>Alex Villazón Torrico, Ph.D. — Decano Nacional DTI</li>
+        <li>Ricardo Nogales Carvajal, Ph.D. — Decano Nacional Olave School of Business (OSB) Acreditada</li>
+        <li>Williams Gonzales Mamani, Ph.D. — Decano Nacional FIA</li>
+      </ol>
+    </section>
+
+    <!-- DESCARGO -->
+    <section id="con-descargo">
+      <h1 class="page-title">/conocenos/descargo-de-responsabilidades <span class="route">/descargo</span></h1>
+
+      <h2 class="section-title">Hero</h2>
+      <ol>
+        <li>Conócenos (breadcrumb)</li>
+        <li>Descargo de responsabilidades</li>
+      </ol>
+
+      <h2 class="section-title">Sección Descargo de Responsabilidades</h2>
+      <ol>
+        <li>Descargo de Responsabilidades</li>
+        <li>La presente Política de Privacidad establece los términos en que la UPB usa y protege la información que es proporcionada por sus usuarios al momento de utilizar sus aplicaciones móviles.</li>
+        <li>Esta compañía está comprometida con la seguridad de los datos de sus usuarios. Cuando le pedimos llenar los campos de información personal con la cual usted pueda ser identificado, lo hacemos asegurando que sólo se empleará de acuerdo con los términos de este documento.</li>
+        <li>La utilización de estos implica su aceptación plena y sin reservas a todas y cada una de las disposiciones incluidas en este Aviso Legal, por lo que si usted no está de acuerdo con cualquiera de las condiciones aquí establecidas, no deberá usar u/o acceder a la aplicación móvil.</li>
+        <li>La Política de Privacidad puede cambiar con el tiempo o ser actualizada por lo que le recomendamos y enfatizamos revisar continuamente esta página para asegurarse que está de acuerdo con dichos cambios. Su uso continuo de cualquier porción de este sitio tras la notificación o anuncio de tales modificaciones constituirá su aceptación de tales cambios.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Política de Protección de Datos Personales</h2>
+      <ol>
+        <li>Política de Protección de Datos Personales</li>
+        <li>Para utilizar algunos de los servicios o acceder a determinados contenidos, deberá proporcionar previamente ciertos datos de carácter personal, que solo serán utilizados para el propósito que fueron recopilados.</li>
+        <li>El tipo de la posible Información que se le sea solicitada incluye, de manera enunciativa más no limitativa, su nombre, dirección de correo electrónico (e-mail), opiniones personales, entre otros, no toda la Información solicitada al momento de participar en el sitio es obligatoria de proporcionarse, salvo aquella que consideremos conveniente y que así se le haga saber.</li>
+        <li>Cómo principio general, este sitio no comparte ni revela información obtenida, excepto cuando haya sido autorizada por usted, o en los siguientes casos:</li>
+        <li>a) Cuando le sea requerido por una autoridad competente y previo el cumplimiento del trámite legal correspondiente.</li>
+        <li>b) Cuando a juicio de esta aplicación sea necesario para hacer cumplir las condiciones de uso y demás términos de la aplicación, o para salvaguardar la integridad de los demás usuarios o de la aplicación.</li>
+      </ol>
+
+      <h2 class="section-title">Sección Información recopilada automáticamente</h2>
+      <ol>
+        <li>Información recopilada automáticamente</li>
+        <li>Además, la aplicación puede recopilar cierta información automáticamente, incluyendo, pero no limitado a el tipo de dispositivo móvil que utilice, los dispositivos móviles de identificación única del dispositivo, la dirección IP de su dispositivo móvil, el sistema operativo móvil, el tipo de móvil navegadores de Internet que utiliza, y la información sobre el modo de usar la aplicación.</li>
+      </ol>
+    </section>
+
+    <hr class="divider">
+
+
+    <section id="carreras-section">
+      <h1 class="page-title"><span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span> Detalle de las 22 carreras de pregrado</h1>
+      <p>Esta sección contiene el detalle de cada carrera de pregrado: perfil profesional, áreas de estudio, mercado de trabajo, ventajas competitivas y datos administrativos (duración, créditos, campus). La información se extrajo del sitio www.upb.edu y sitios legacy de la UPB.</p>
+
+      <div class="note">
+        <span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span> <strong>Nota:</strong> Cada carrera tiene tres versiones idénticas (Cochabamba, La Paz, Santa Cruz) con diferentes jefes de carrera y testimonios de estudiantes locales. El contenido descriptivo (perfil, malla, áreas) se mantiene consistente entre campus.
+      </div>
+    </section>
+    <hr class="divider">
+
+    <section id="car-administracion">
+      <h1 class="page-title">Administración de Empresas <span class="route">FACED / OSB</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 8 semestres · <strong>Créditos:</strong> ≈219 · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>El Licenciado en Administración de Empresas es un profesional emprendedor bilingüe (inglés o francés), que responde a un código de ética empresarial.</li>
+        <li>Crear, desarrollar y administrar empresas públicas o privadas.</li>
+        <li>Desarrollar y potenciar habilidades de liderazgo.</li>
+        <li>Utilizar la tecnología como herramienta de gestión.</li>
+        <li>Diseñar y formular estrategias empresariales para mercados nacionales e internacionales.</li>
+        <li>Realizar diagnósticos y generar propuestas innovadoras en empresas de diferente tamaño y sector.</li>
+        <li>Evaluar la valoración económica de empresas y proponer políticas financieras.</li>
+        <li>Detectar oportunidades de inversión y expansión para la empresa y desarrollar planes de negocio.</li>
+      </ol>
+      <h2 class="section-title">Misión y Visión</h2>
+      <div class="quote"><strong>Misión:</strong> Formar profesionales en Administración de Empresas comprometidos con la excelencia académica, ética, responsabilidad social e innovación, manteniéndose a la vanguardia del conocimiento.</div>
+      <div class="quote"><strong>Visión:</strong> Ser referentes en Bolivia y reconocidos a nivel internacional, en la formación de profesionales en Administración de Empresas altamente competitivos a nivel global.</div>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Orientación de la currícula hacia la innovación tecnológica, el triple impacto, la economía circular, el cumplimiento de los ODS y la RSE.</li>
+        <li>Uso de herramientas de ciencia de datos e inteligencia artificial.</li>
+        <li>Conformación de equipos multidisciplinarios enfocados en la investigación (club de estrategia, libros, ciencia de datos e IA).</li>
+        <li>Personal docente con amplia experiencia académica y empresarial.</li>
+        <li>Perfil con fuerte orientación a desarrollo de estrategias, emprendedurismo, habilidades gerenciales y consultoría MyPe.</li>
+        <li>Opción de titulación paralela con la University of London.</li>
+        <li>Acceso a simuladores de negocios desde el inicio (CESIM, simulador de hoteles).</li>
+        <li>Plataformas de información para análisis y toma de decisiones: Refinitiv y Passport.</li>
+        <li>Clases impartidas por profesores extranjeros.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-analitica">
+      <h1 class="page-title">Analítica Gerencial de Datos <span class="route">FACED / OSB</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 8 semestres · <strong>Créditos:</strong> 208 créditos, 63 materias · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>El Analista Gerencial de Datos de la UPB tendrá la capacidad de desarrollar y aplicar modelos analíticos avanzados.</li>
+        <li>Realizar investigación de alto rigor científico a partir de la creación de modelos predictivos y optimización en procesos empresariales.</li>
+        <li>Como profesional, te dedicarás a extraer y transformar datos para convertirlos en información útil y generar valor.</li>
+        <li>Construir algoritmos de aprendizaje automatizado para crear modelos predictivos y encontrar patrones y tendencias ocultos en el mercado.</li>
+        <li>Cubrir temas esenciales como toma de decisiones, comunicación empresarial y tecnología.</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Carrera nueva con enorme proyección hacia el futuro.</li>
+        <li>Formación exhaustiva y multidisciplinaria que combina estadística, informática, machine learning y economía empresarial.</li>
+        <li>Dominio técnico de lenguajes y herramientas: Python, RStudio (R), SQL, Tableau.</li>
+        <li>Malla compuesta por 8 semestres, 63 materias y 208 créditos.</li>
+        <li>Divisiones del contenido: gestión y negocios, Ciencias Exactas, economía.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-economia">
+      <h1 class="page-title">Economía <span class="route">FACED / OSB</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 8 semestres · <strong>Créditos:</strong> 196 · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>El Licenciado en Economía es un profesional bilingüe (inglés o francés), con valores éticos.</li>
+        <li>Manejo adecuado de instrumentos teóricos y empíricos para analizar y evaluar causas y efectos en cualquier campo en el que la asignación eficiente de recursos escasos sea un objetivo.</li>
+        <li>Preparado para realizar estudios y prácticas en el Centro de Investigaciones Económicas y Empresariales (CIEE/UPB).</li>
+        <li>Continuar formación en programas de Postgrado UPB o en centros de postgrado más exigentes a nivel internacional.</li>
+      </ol>
+      <h2 class="section-title">Misión y Visión</h2>
+      <div class="quote"><strong>Misión:</strong> Proporcionar una formación integral a los futuros profesionales Economistas con valores, practicando la responsabilidad, principios éticos, altamente calificados y competitivos a nivel nacional e internacional.</div>
+      <div class="quote"><strong>Visión:</strong> Ser una carrera líder en la formación integral de profesionales Economistas; reconocidos a nivel nacional e internacional.</div>
+      <h2 class="section-title">Menciones disponibles</h2>
+      <ol>
+        <li>Economía de Empresa (Finanzas): para estudiantes que buscan especializarse en la gestión de recursos financieros o desenvolverse en instituciones con fines de lucro.</li>
+        <li>Desarrollo Económico: para estudiantes que quieren especializarse en gestión de recursos diferentes al financiero y desempeñarse en fundaciones u ONG sin fines de lucro.</li>
+        <li>Relaciones Internacionales: para estudiantes que deseen especializarse en aplicación de la ciencia económica en ámbitos políticos, de negociación o representación de colectivos.</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>27 años de trayectoria.</li>
+        <li>University of London reconoce a la UPB como Centro de Enseñanza Reconocido.</li>
+        <li>Centro vinculado: CIEE (Centro de Investigaciones Económicas y Empresariales).</li>
+        <li>Carrera creada en 2002 sede La Paz mediante Resolución Ministerial.</li>
+        <li>Calidad educativa avalada por University of London.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-comercial">
+      <h1 class="page-title">Ingeniería Comercial <span class="route">FACED / OSB</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 8 semestres · <strong>Créditos:</strong> 201 · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>Formar equipos y facilitar la colaboración para alcanzar las metas y objetivos del grupo.</li>
+        <li>Aplicar herramientas para analizar situaciones y evaluar alternativas de solución a problemas en el entorno empresarial.</li>
+        <li>Trabajar en diversas áreas de una empresa productiva o de servicios.</li>
+        <li>En el área de marketing: diseña e implementa estrategias de marketing estratégico y operativo, realiza investigaciones de mercado, diseña sistemas de distribución, desarrolla plan de medios.</li>
+        <li>En el área financiera: se desempeña como analista de créditos, desarrollo y evaluación de proyectos de inversión.</li>
+      </ol>
+      <h2 class="section-title">Áreas de estudio / énfasis</h2>
+      <ol>
+        <li>Negocios Internacionales</li>
+        <li>Comercio Electrónico</li>
+        <li>Finanzas</li>
+        <li>Marketing Relacional e Industrial</li>
+        <li>Producción y Calidad</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Opción de doble titulación con University of London.</li>
+        <li>Los programas de titulación paralela UoL tienen duración de 4 años en UPB + 3 años UoL (BSc).</li>
+        <li>12 cursos UoL que deben ser aprobados para obtener la titulación (4 cursos por año).</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-financiera">
+      <h1 class="page-title">Ingeniería Financiera <span class="route">FACED / OSB</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 8-9 semestres · <strong>Créditos:</strong> — · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>El Ingeniero Financiero es un profesional bilingüe (inglés o francés).</li>
+        <li>Domina las herramientas tecnológicas de la informática, de la simulación y la modelación.</li>
+        <li>Toma decisiones de inversión, financiamiento y dividendos en entornos cambiantes y sujetos a múltiples restricciones.</li>
+        <li>Busca maximizar el valor de las empresas.</li>
+        <li>Analizar la situación financiera de la organización a través de los estados financieros.</li>
+        <li>Elaborar y evaluar proyectos de inversión.</li>
+        <li>Analizar y determinar la estructura de capital y financiera.</li>
+        <li>Desarrollar estrategias de inversión y financiamiento.</li>
+      </ol>
+      <h2 class="section-title">Áreas de estudio / énfasis</h2>
+      <ol>
+        <li>Planeación</li>
+        <li>Gestión financiera, de crédito, de riesgos, de costos</li>
+        <li>Tesorería</li>
+        <li>Banca comercial / corporativa y de inversión</li>
+        <li>Seguros</li>
+        <li>Finanzas internacionales</li>
+        <li>Inversiones</li>
+        <li>Mercado de valores / Análisis bursátil</li>
+        <li>Consultoría financiera</li>
+        <li>Evaluación de proyectos</li>
+        <li>Análisis de Inversión</li>
+        <li>Estructuración de Productos Financieros</li>
+        <li>Project Finance</li>
+        <li>Ejecutivo de cuenta en corredoras de bolsa y bancos</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Creada en julio del 2003. Rediseño curricular en 2017.</li>
+        <li>Convenio con el FMI - Instituto de Modelación Financiera.</li>
+        <li>Acceso a plataformas financieras modernas.</li>
+        <li>Posibilidad de doble titulación.</li>
+        <li>Jefe de Carrera: Mgr. Sharon Arandia Vega.</li>
+        <li>Cuerpo docente: Mgr. Juan Carlos Lora, Mgr. Carlos Rojas, Lic. Cesar Cabrera, Mgr. Daniela Agudo (Mercado de Valores).</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-marketing">
+      <h1 class="page-title">Marketing y Logística <span class="route">FACED / OSB</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 8 semestres · <strong>Créditos:</strong> 199 · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>El Licenciado en Marketing y Logística es un profesional bilingüe (inglés o francés).</li>
+        <li>Investigar, analizar, planificar, orientar, dirigir e implementar con eficacia los diferentes procesos comerciales en mercados de consumo masivo, industriales, de comercio y servicios.</li>
+        <li>Responder a las necesidades cambiantes de los consumidores.</li>
+        <li>Posicionar productos y servicios.</li>
+        <li>Aplicar técnicas de comercialización de alta competitividad.</li>
+        <li>Optimizar los procedimientos de distribución de los bienes o servicios.</li>
+        <li>Asesorar sobre las ventajas de la localización del negocio y puntos de venta (logística).</li>
+      </ol>
+      <h2 class="section-title">Áreas de estudio / énfasis</h2>
+      <ol>
+        <li>Logística</li>
+        <li>Publicidad</li>
+        <li>Servicios</li>
+      </ol>
+      <h2 class="section-title">Mercado de trabajo</h2>
+      <ol>
+        <li>Gerente de Producto</li>
+        <li>Gerente de Marca</li>
+        <li>Especialista en Logística</li>
+        <li>Especialista en Marketing de Servicios</li>
+        <li>Gerente de Ventas</li>
+        <li>Especialista en Merchandising</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Cambio de nombre en 2003 mediante Resolución Ministerial. Reformulación de malla curricular en 2017.</li>
+        <li>Formación en elementos básicos del Marketing: estrategia, ventaja competitiva, producto, precio, distribución, promoción, procesos y personas.</li>
+        <li>Nuevas tendencias: Endomarketing, Neuromarketing, Inteligencia de Mercados, Marketing Digital, Branding.</li>
+        <li>Uso de Inteligencia Artificial en Marketing integrado al currículo.</li>
+        <li>Laboratorio de Neuromarketing.</li>
+        <li>Jefe de la Carrera desde 2010, también responsable del Laboratorio de Neuromarketing.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-rni">
+      <h1 class="page-title">Relaciones y Negocios Internacionales <span class="route">FACED / OSB</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 8 semestres · <strong>Créditos:</strong> — · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>Construyendo puentes globales, promoviendo la cooperación.</li>
+        <li>Formar profesionales capaces de comprender y gestionar las interacciones y conexiones globales entre países y empresas.</li>
+        <li>Los estudiantes adquieren conocimientos en economía, derecho, negocios y diplomacia.</li>
+        <li>Habilidades en comunicación intercultural y negociación internacional.</li>
+        <li>Análisis del escenario global altamente cambiante y dinámico.</li>
+        <li>Conocimientos en economía, gestión, derecho internacional y relaciones internacionales en todas sus vertientes.</li>
+        <li>Relacionamiento internacional con los ámbitos empresarial, económico e institucional.</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Capacidad de adaptación intercultural para trabajar en entornos multiculturales.</li>
+        <li>Oportunidades laborales globales: multinacionales, organizaciones internacionales (ONU, OMC, UE), gobiernos, consultorías.</li>
+        <li>Áreas: comercio exterior, relaciones internacionales, gestión de proyectos.</li>
+        <li>Red de contactos a través de convenios de cooperación entre la UPB e instituciones, empresas y organizaciones.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-comunicacion">
+      <h1 class="page-title">Comunicación <span class="route">FACED / OSB</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 8 semestres · <strong>Créditos:</strong> — · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>Hoy la comunicación es fundamental para las empresas, las organizaciones, las instituciones y los individuos.</li>
+        <li>Lo que no aparece en los medios de comunicación y en las redes sociales no existe.</li>
+        <li>El licenciado en Comunicación de la UPB, haciendo un uso experto de las nuevas tecnologías, es capaz de analizar, producir, gestionar y difundir información y contenido.</li>
+        <li>Responde a las demandas y a los retos de la sociedad de la información contemporánea.</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Laboratorio de producción audiovisual con equipo profesional y software especializado.</li>
+        <li>Espacio para producción, experimentación e investigación en estudios visuales, transmedia y producción audiovisual.</li>
+        <li>Apoyo a las asignaturas para crear productos multimedia y narrativas transmedia.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-derecho">
+      <h1 class="page-title">Derecho <span class="route">FACED / OSB</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 8 semestres · <strong>Créditos:</strong> — · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>Formación integral con valores éticos y enfoque en el ámbito comercial e internacional.</li>
+        <li>Asignaturas clave: Derecho Comercial III, Derecho Comercial Internacional, Gobierno Corporativo, Derecho Constitucional, Procedimientos Especiales, Derecho Político.</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Jefa de Carrera con maestría en Derecho de los Negocios Internacionales por la Universidad Complutense de Madrid.</li>
+        <li>Docente con 10 años de experiencia académica y 18 años de experiencia profesional.</li>
+        <li>Vínculo con estudios jurídicos importantes del país.</li>
+        <li>Programa Taller de Expresión Oral y Escrita.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-diseno">
+      <h1 class="page-title">Diseño Gráfico <span class="route">FACED / OSB</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 8 semestres · <strong>Créditos:</strong> — · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>El profesional en Diseño Gráfico de la UPB tiene la capacidad para intervenir en equipos de trabajo interactivo para elaborar proyectos empresariales, gubernamentales y comunitarios.</li>
+        <li>Participar en la planificación de diseño editorial, señalética, multimedia, comunicación visual y construcción de mensajes visuales.</li>
+        <li>Formación integral para interactuar e interrelacionarse en labores de consultoría, asesoramiento y emprendedurismo.</li>
+        <li>Elaboración de manuales de identidad corporativa.</li>
+        <li>Participación en arbitraje, peritaje, evaluación de proyectos.</li>
+        <li>La carrera responde a la necesidad de concebir, producir y difundir conceptos, mensajes e ideas por el medio visual.</li>
+        <li>Productos: Identidad Corporativa, conceptos publicitarios directos y efectivos, ilustraciones, empaques, multimedia.</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Carrera con gran potencial en nuestra sociedad y cualidades únicas para la demanda del mercado internacional.</li>
+        <li>Resultados manifestados en Identidad Corporativa coherente, conceptos publicitarios efectivos, ilustración, empaques, multimedia capaces de inducir cambios de comportamiento.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-turismo">
+      <h1 class="page-title">Gerencia Global en Turismo y Hospitalidad <span class="route">FACED / OSB</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 8 semestres (estimado) · <strong>Créditos:</strong> — · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>Carrera nueva, sumada a la oferta de la UPB para 2026.</li>
+        <li>Adaptada a las nuevas necesidades del mercado.</li>
+        <li>Formación de líderes para la industria global de turismo y hospitalidad.</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Incorporación de módulos en inteligencia artificial, ciencia de datos y Business Intelligence.</li>
+        <li>Programa diseñado para responder a los desafíos del mercado global de turismo y hospitalidad.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-psicologia">
+      <h1 class="page-title">Psicología Organizacional <span class="route">FACED / OSB</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 8 semestres · <strong>Créditos:</strong> — · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>Un Psicólogo Organizacional es una persona principalmente formada en valores y principios éticos.</li>
+        <li>Sólidos conocimientos, habilidades y manejo de herramientas para analizar, interpretar y comprender de manera objetiva las oportunidades, problemas y necesidades de gestión del talento humano.</li>
+        <li>Especialista en desarrollo del talento humano mediante capacitación en ciencias del comportamiento.</li>
+        <li>Participa en tres niveles de organización: personal, grupal y organizacional.</li>
+        <li>Actúa como un agente de cambio.</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Carrera nueva iniciada en 2019.</li>
+        <li>Partiendo de una sólida formación en las áreas de las ciencias del comportamiento y empresariales.</li>
+        <li>Capacitación para usar conocimientos a nivel estratégico y operativo de las organizaciones.</li>
+        <li>Salidas: cualquier tipo de Organizaciones públicas o privadas; consultorías para gestión del desempeño, resolución de conflicto, desarrollo de capacidades, formación continua.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-arquitectura">
+      <h1 class="page-title">Arquitectura <span class="route">FIA / EDTI</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 10 semestres · <strong>Créditos:</strong> 264 (también referenciado como 243) · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>El Arquitecto de formación bilingüe está capacitado para:</li>
+        <li>Desarrollar proyectos arquitectónicos.</li>
+        <li>Administrar recursos técnicos en condiciones ajustadas al entorno, disposiciones y normas legales vigentes.</li>
+        <li>Promover la profundización de valores socioculturales de las construcciones.</li>
+        <li>Dirigir la planificación, diseño y ejecución de obras civiles.</li>
+        <li>La carrera responde a la necesidad de mejorar la calidad de vida mediante innovación en espacios de vivienda, trabajo, recreación, transporte, comercio, educación y salud.</li>
+      </ol>
+      <h2 class="section-title">Áreas de estudio / énfasis</h2>
+      <ol>
+        <li>Diseño y Expresión</li>
+        <li>Urbanismo y Ciencias Sociales</li>
+        <li>Tecnología</li>
+        <li>Generación de Empresas</li>
+      </ol>
+      <h2 class="section-title">Mercado de trabajo</h2>
+      <ol>
+        <li>Gabinetes de profesionales independientes (diseñando y construyendo proyectos)</li>
+        <li>Empresas constructoras y consultoras de arquitectura</li>
+        <li>Organismos públicos en planificación urbana y obras públicas</li>
+        <li>Organizaciones no gubernamentales</li>
+      </ol>
+      <h2 class="section-title">Materias del primer semestre (referencia)</h2>
+      <ol>
+        <li>Composición Arquitectónica I</li>
+        <li>Morfología I</li>
+        <li>Geometría Descriptiva I</li>
+        <li>Diseño Asistido por Computadora I</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Reacreditada al MERCOSUR, avalando excelencia académica.</li>
+        <li>Centro vinculado: Centro de Investigaciones en Arquitectura y Urbanismo (CIAU).</li>
+        <li>Talleres con seguimiento individualizado, laboratorio de materiales, diseño con soporte informático.</li>
+        <li>Malla curricular actualizada: contenidos alineados con las últimas tendencias en arquitectura y urbanismo.</li>
+        <li>Jefa de Carrera: Mgr. Arq. Sofía Esther Del Castillo Celis.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-civil">
+      <h1 class="page-title">Ingeniería Civil <span class="route">FIA / EDTI</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 9 semestres · <strong>Créditos:</strong> 221 · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>El Ingeniero Civil tiene una formación interdisciplinaria y sólidos conocimientos para:</li>
+        <li>Formular propuestas técnicas y económicas para participar en las licitaciones de obras públicas y privadas.</li>
+        <li>Aplicar normas nacionales o internacionales para el control de calidad de los materiales utilizados en la construcción.</li>
+        <li>Realizar estudios de factibilidad técnico-económica y diseño final de proyectos de obras civiles.</li>
+        <li>Demostrar habilidades de comunicación efectiva, capacidad de trabajar como líderes o como parte de equipos multidisciplinarios.</li>
+      </ol>
+      <h2 class="section-title">Áreas de estudio / énfasis</h2>
+      <ol>
+        <li>Ingeniería de Carreteras con Cartografía Digital e Imágenes</li>
+        <li>Ingeniería Estructural y Geotecnia</li>
+        <li>Ingeniería Hidráulica</li>
+        <li>Ingeniería Sanitaria y Ambiental</li>
+        <li>Ingeniería de Puentes y obras especiales</li>
+        <li>Ingeniería de Materiales</li>
+        <li>Gestión de obras civiles</li>
+      </ol>
+      <h2 class="section-title">Mercado de trabajo</h2>
+      <ol>
+        <li>Servicios y empresas dedicadas a gestión, diseño, construcción y operación de proyectos de infraestructura vial, hidráulica, sanitaria, y desarrollo social</li>
+        <li>Libre iniciativa empresarial como propietarios de empresas constructoras o consultoras</li>
+        <li>Sector público, Prefecturas, Alcaldías, Organismos de Cooperación Internacional</li>
+        <li>Universidades</li>
+        <li>Empresas de generación de energía eléctrica</li>
+        <li>Empresas de explotación de hidrocarburos, mineras</li>
+        <li>Organismos de desarrollo alternativo</li>
+        <li>Servicios de saneamiento ambiental</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-produccion">
+      <h1 class="page-title">Ingeniería de la Producción <span class="route">FIA / EDTI</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 9 semestres · <strong>Créditos:</strong> 213 · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>La carrera Ingeniería de la Producción, única en Bolivia, es una ingeniería de Procesos Industriales.</li>
+        <li>Relacionada con el diseño, instalación, operación y optimización de los sistemas de transformación.</li>
+        <li>Generar valor agregado sobre materias primas e insumos.</li>
+        <li>Conseguir productos y servicios que satisfagan plenamente los requerimientos de los clientes.</li>
+        <li>Combinar el manejo de los recursos naturales, humanos, financieros, tecnológicos y sociales.</li>
+        <li>Adquirir habilidades para la toma de decisiones y un conocimiento global de las organizaciones.</li>
+      </ol>
+      <h2 class="section-title">Áreas de estudio / énfasis</h2>
+      <ol>
+        <li>Procesos Unitarios Industriales</li>
+        <li>Gestión de Calidad</li>
+        <li>Ingeniería de Procesos Productivos</li>
+        <li>Biotecnología Industrial</li>
+        <li>Energía y Medio Ambiente</li>
+        <li>Gerencia y Administración de Empresas</li>
+        <li>Preparación y Evaluación de Proyectos de Inversión</li>
+      </ol>
+      <h2 class="section-title">Especialidades</h2>
+      <ol>
+        <li>Gestión Industrial</li>
+        <li>Procesos (la más completa de Bolivia)</li>
+        <li>Medio Ambiente</li>
+        <li>Alimentos</li>
+        <li>Biotecnología Industrial</li>
+        <li>Gestión de Calidad</li>
+        <li>Preparación y Evaluación de Proyectos</li>
+      </ol>
+      <h2 class="section-title">Mercado de trabajo</h2>
+      <ol>
+        <li>Industrias manufactureras (alimentos y bebidas, cuero, vidrio, papel, cemento, minería, madera, metalmecánica, petroquímica, química, biotecnológica, farmacéutica, cosmética)</li>
+        <li>Organizaciones comerciales y de servicio (universidades, bancos, consultoras, empresas de telecomunicaciones, servicios básicos, mantenimiento)</li>
+        <li>Industria y servicios de logística y transformación petrolera</li>
+        <li>Instituciones públicas y privadas a nivel nacional e internacional</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Centros de investigación vinculados: CIPI (Centro de Investigaciones en Procesos Industriales), CIAA (Centro de Investigaciones Agrícolas y Agroindustriales), CIF (Centro de Investigaciones Fitoquímicas).</li>
+        <li>Inició en La Paz en enero 2005 con plan 2+2.5; desde 2012 programa completo en La Paz; desde 2018 contenido nuevo.</li>
+        <li>Especialidades: Gerencia Industrial y Procesos (esta última la más completa en Bolivia).</li>
+        <li>Formación bilingüe.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-medioambiente">
+      <h1 class="page-title">Ingeniería del Medio Ambiente y Energías Alternativas <span class="route">FIA / EDTI</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 9-10 semestres · <strong>Créditos:</strong> — · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>Carrera enfocada en la gestión ambiental, energías renovables y eficiencia energética.</li>
+        <li>Formación para enfrentar los desafíos ambientales y energéticos contemporáneos.</li>
+        <li>Sólida base técnica para el desarrollo sostenible.</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Vinculada a centros de investigación: Laboratorio de Energías Alternativas, Centro de Investigaciones en Ingeniería Civil y Ambiental.</li>
+        <li>Alineada con los Objetivos de Desarrollo Sostenible (ODS).</li>
+        <li>Enfoque en transición energética y soluciones ambientales innovadoras.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-industrial">
+      <h1 class="page-title">Ingeniería Industrial y de Sistemas <span class="route">FIA / EDTI</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 9 semestres · <strong>Créditos:</strong> — · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>Por su formación técnica y gerencial y por la continua vinculación de la teoría y la práctica, el Ing. Industrial y de Sistemas está capacitado para desempeñar actividades en:</li>
+        <li>Empresas manufactureras (cuero, vidrio, papel, cemento, madera, metalmecánica).</li>
+        <li>Empresas de servicio.</li>
+        <li>Consultorías.</li>
+        <li>Asesoramiento en proyectos de inversión.</li>
+        <li>Su especialidad está relacionada con la planificación estratégica y la gestión de la integración de la tecnología de la información (IT) en las organizaciones.</li>
+        <li>Realiza trabajos en sistemas de inteligencia de negocios (BI), analítica de datos, redes sociales empresariales, gestión del conocimiento, IT Networking, desarrollo de sistemas de información.</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Creada oficialmente el 19 de febrero de 2001 (R.M. No. 75).</li>
+        <li>67 materias distribuidas en 9 semestres de estudio.</li>
+        <li>Primera universidad a nivel nacional en seguir lineamientos de referentes internacionales, al incluir la rama sistémica en su malla curricular.</li>
+        <li>Carrera innovadora y diferenciadora.</li>
+        <li>Enfoque importante a la gestión de procesos productivos, sistemas computacionales y gestión empresarial.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-bioingenieria">
+      <h1 class="page-title">Bioingeniería en Recursos Naturales <span class="route">FIA / EDTI</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 9-10 semestres · <strong>Créditos:</strong> — · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>Desarrolla conocimientos en bioingeniería para escalar la producción de bioproductos innovadores que contribuyan al bienestar de las personas y la conservación del medio ambiente.</li>
+        <li>Desarrollar líneas de investigación relacionadas con la agricultura, el medio ambiente y la biotecnología.</li>
+        <li>Diseñar tecnologías aplicadas a la biología y a la medicina: prótesis, órganos y tejidos artificiales, equipos de instrumentación biomédica, sistemas de análisis de señales e imágenes biológicas y médicas.</li>
+        <li>Procesos biotecnológicos en las industrias de alimentos, química y farmacéutica.</li>
+        <li>Estudiar sistemas biológicos para desarrollar aplicaciones tecnológicas.</li>
+      </ol>
+      <h2 class="section-title">Mercado de trabajo</h2>
+      <ol>
+        <li>Hospitales, clínicas y centros médicos</li>
+        <li>Empresas de equipos y suministros médicos</li>
+        <li>Empresas farmacéuticas</li>
+        <li>Institutos de regulación de medicamentos</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Carrera nueva con enorme proyección.</li>
+        <li>Infraestructura de calidad: cuenta con el Centro de Investigación Fitoquímica, enfocado en energías verdes y química sostenible.</li>
+        <li>Laboratorios académicos que integran teoría y práctica en el proceso de aprendizaje.</li>
+        <li>Jefa de Carrera: Sandra Liliana Ibáñez Calero, Ph.D.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-ia">
+      <h1 class="page-title">Ingeniería de Inteligencia Artificial <span class="route">FIA / EDTI</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 9-10 semestres · <strong>Créditos:</strong> — · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>Transformando datos en soluciones que cambian el mundo.</li>
+        <li>Formar ingenieros capaces de diseñar, desarrollar e implementar sistemas inteligentes que resuelvan problemas complejos en diversos sectores.</li>
+        <li>Integrar conocimientos de computación, matemáticas, ciencia de datos y ética.</li>
+        <li>Impulsar la innovación tecnológica, el emprendimiento y el desarrollo en la sociedad.</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Carrera nueva, sumada a la oferta de la UPB para 2026.</li>
+        <li>Centro vinculado: Instituto de Inteligencia Computacional (IIC).</li>
+        <li>Jefe de Carrera: Mgr. Branko Lenar Fernández Rojas.</li>
+        <li>Docentes especializados en programación, herramientas informáticas, algorítmica, ingeniería de software, autómatas y compilación.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-sistemas">
+      <h1 class="page-title">Ingeniería de Sistemas Computacionales <span class="route">FIA / EDTI</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 9 semestres · <strong>Créditos:</strong> 230 · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>Codificando soluciones, transformando el mañana.</li>
+        <li>Brindar soluciones informáticas a instituciones industriales o de servicios tanto a nivel de software como de hardware.</li>
+        <li>Promover el desarrollo de tres capacidades fundamentales: espíritu de análisis, desarrollo de una visión del sistema futuro y trabajo interdisciplinario.</li>
+        <li>Administrar sistemas informáticos y desarrollar aplicaciones a medida del cliente en diferentes campos.</li>
+        <li>Relacionarse con el mundo profesional en cualquier rama: Economía, Educación, Ingenierías, Ciencias de la Salud, Telecomunicaciones.</li>
+      </ol>
+      <h2 class="section-title">Materias del primer semestre (referencia)</h2>
+      <ol>
+        <li>Álgebra Lineal</li>
+        <li>Matemáticas para Ingeniería I</li>
+        <li>Introducción a la EDTI</li>
+        <li>Programación I</li>
+        <li>Arquitectura y Tecnología de Computadoras</li>
+        <li>Técnicas de Comunicación Escrita</li>
+        <li>English Beginners</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-electromecanica">
+      <h1 class="page-title">Ingeniería Electromecánica <span class="route">FIA / EDTI</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 9-10 semestres · <strong>Créditos:</strong> — · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>Formación integral en sistemas electromecánicos modernos.</li>
+        <li>Competencias técnicas para diseñar, operar y mantener sistemas industriales complejos.</li>
+        <li>Enfoque en automatización, robótica y eficiencia energética.</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Centros de investigación vinculados: LITIR (Laboratorio de Innovación Tecnológica Industrial y Robótica).</li>
+        <li>Áreas de investigación: análisis vibracional, mantenimiento basado en condición (MBC), sistemas de automatización industrial, sistemas inteligentes para monitoreo de desastres, bio-mecatrónica.</li>
+        <li>Implementación de algoritmos de inteligencia artificial para detección de fallas.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="car-telecomunicaciones">
+      <h1 class="page-title">Ingeniería Electrónica y Telecomunicaciones <span class="route">FIA / EDTI</span></h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;"><strong>Duración:</strong> 9-10 semestres · <strong>Créditos:</strong> — · <strong>Campus:</strong> Cochabamba, La Paz, Santa Cruz</p>
+      <h2 class="section-title">Perfil profesional</h2>
+      <ol>
+        <li>Formar profesionales con los conocimientos técnicos necesarios para participar en el diseño, desarrollo, implementación, administración, operación y mantenimiento de sistemas Electrónicos y de Telecomunicaciones.</li>
+        <li>Utilizar tecnología de vanguardia y de constante avance tecnológico.</li>
+        <li>Contar con nuevas tecnologías, eficiencia energética y uso de energías amigables con el medio ambiente.</li>
+        <li>Inter-conectividad e inter-operabilidad de redes de transmisión de datos.</li>
+        <li>Responder a las demandas del mercado laboral con conocimientos y liderazgo, asumir iniciativas innovadoras.</li>
+      </ol>
+      <h2 class="section-title">¿Por qué estudiar en la UPB?</h2>
+      <ol>
+        <li>Creada el 12 de octubre de 2005 (Resolución Ministerial No. 349/2005).</li>
+        <li>Rediseño curricular en 2017 (Resolución Ministerial R.M. 2660 del 4 de octubre).</li>
+        <li>Capítulo Profesional de Telecomunicaciones del IEEE - COMSOC Sección Bolivia.</li>
+        <li>Rama Estudiantil IEEE.</li>
+        <li>Beca para estudiantes de IET: 1000 USD/mes para manutención, seguro médico, pasajes ida/vuelta y vivienda.</li>
+        <li>Jornadas científico-académicas anuales.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+
+    <section id="centros-section">
+      <h1 class="page-title"><span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></svg></span> Detalle de los 20 centros de investigación</h1>
+      <p>Bajo el Vicerrectorado de Investigación de la UPB operan 20 unidades de investigación. Están agrupadas en dos grandes áreas: Ingenierías y Arquitectura (ramas técnicas) y Ciencias Empresariales y Derecho (ramas sociales y económicas).</p>
+    </section>
+    <hr class="divider">
+
+    <section id="cen-cipi">
+      <h1 class="page-title">Centro de Investigaciones en Procesos Industriales (CIPI) <span class="route">Ingenierías y Arquitectura</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">El CIPI se ha creado con el propósito de realizar estudios de carácter técnico-científico que tienen como objetivo primordial la mejora de la competitividad y la productividad de las empresas industriales de la región y el país, dentro del marco de desarrollo industrial ecológicamente sostenible.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Programa de Recursos Naturales: desarrollo de productos y procesos industriales aprovechando los recursos naturales y la biodiversidad boliviana.</li>
+        <li>Programa de Desarrollo Industrial Ecológicamente Sostenible: aplicación de técnicas de producción más limpia y tratamiento de residuos en industrias establecidas.</li>
+        <li>Programa de Eficiencia y Optimización Energética en la industria nacional.</li>
+        <li>Vinculado con la carrera de Ingeniería de la Producción.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-cioe">
+      <h1 class="page-title">Centro de Investigaciones Ópticas y Energías <span class="route">Ingenierías y Arquitectura</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">Centro especializado en investigación en holografía dinámica, física de láseres, óptica, optoelectrónica y desarrollo de dispositivos fotónicos de bajo costo para el diagnóstico de enfermedades infecciosas.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Holografía dinámica</li>
+        <li>Física de láseres</li>
+        <li>Óptica</li>
+        <li>Optoelectrónica</li>
+        <li>Desarrollo de dispositivos fotónicos de bajo costo para diagnóstico médico</li>
+        <li>Su Director ha obtenido en cuatro ocasiones el Premio Nacional de Ciencias y Tecnología Boliviano y una medalla al mérito científico otorgada por el Honorable Concejo Municipal de Cochabamba.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-cinti">
+      <h1 class="page-title">Centro de Investigaciones en Nuevas Tecnologías Informáticas <span class="route">Ingenierías y Arquitectura</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">Centro dedicado a la investigación, desarrollo e innovación en nuevas tecnologías informáticas para resolver problemas reales del país.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Desarrollo de software y soluciones tecnológicas</li>
+        <li>Investigación en nuevas tecnologías informáticas emergentes</li>
+        <li>Aplicaciones de tecnologías informáticas a problemas industriales y sociales</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-cica">
+      <h1 class="page-title">Centro de Investigaciones en Ingeniería Civil y Ambiental <span class="route">Ingenierías y Arquitectura</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">Centro de investigación aplicada en áreas de ingeniería civil, infraestructura y medio ambiente.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Ingeniería de carreteras y transporte</li>
+        <li>Ingeniería estructural y geotecnia</li>
+        <li>Ingeniería hidráulica y sanitaria</li>
+        <li>Ingeniería ambiental</li>
+        <li>Ingeniería de materiales</li>
+        <li>Vinculado con la carrera de Ingeniería Civil.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-ciau">
+      <h1 class="page-title">Centro de Investigaciones en Arquitectura y Urbanismo (CIAU) <span class="route">Ingenierías y Arquitectura</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">El CIAU fue creado para implementar, desarrollar, ejecutar y consolidar proyectos de investigación en las áreas de Arquitectura y el Urbanismo, y para realizar estudios técnico-científicos que apoyen a solventar las necesidades de la región y el país.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Arquitectura y diseño: Teoría de la arquitectónica y el diseño, evolución de la arquitectura en Bolivia, transformaciones en la arquitectura, representación y modelado.</li>
+        <li>Hábitat y vivienda: La vivienda en Bolivia, la vivienda social, asentamientos informales, políticas habitacionales, financiación de la vivienda.</li>
+        <li>Desarrollo urbano y territorial: Teorías e historia de lo urbano, procesos de planificación urbana y territorial, mercados inmobiliarios, diferenciación socioespacial, movilidad urbana, espacio público, sistemas de información territorial.</li>
+        <li>Participa en talleres internacionales de arquitectura (UPB - ENSACF Francia).</li>
+        <li>Proyectos sobre patrimonio, paisajes frágiles y recuperación urbana.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-citie">
+      <h1 class="page-title">Centro de Innovación en Tecnologías de Información para Educación y Empresas <span class="route">Ingenierías y Arquitectura</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">Centro dedicado a la innovación en tecnologías aplicadas a la educación y al ámbito empresarial.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Desarrollo de plataformas educativas</li>
+        <li>Tecnologías de información aplicadas a la empresa</li>
+        <li>Innovación en métodos pedagógicos digitales</li>
+        <li>Transformación digital en organizaciones</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-cif">
+      <h1 class="page-title">Centro de Investigaciones Fitoquímicas (CIF) <span class="route">Ingenierías y Arquitectura</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">Centro especializado en investigación fitoquímica con enfoque en energías verdes y química sostenible.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Separación, identificación y cuantificación de metabolitos antioxidantes</li>
+        <li>Química de bio-moléculas: separación, purificación y ensayos biológicos de compuestos activos de plantas bolivianas</li>
+        <li>Energías verdes y química sostenible</li>
+        <li>Vinculado con la carrera de Bioingeniería en Recursos Naturales.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-iic">
+      <h1 class="page-title">Instituto de Inteligencia Computacional (IIC) <span class="route">Ingenierías y Arquitectura</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">El IIC tiene la visión de poner a Bolivia en el mapa de la investigación y el desarrollo de la Inteligencia Artificial, investigando, innovando y aplicando tecnologías de punta de I.A. para resolver problemas reales en Bolivia y América Latina.</div>
+      <div class="quote"><strong>Misión:</strong> Contribuir al desarrollo a largo plazo de los recursos en I.A. aplicada en Bolivia y América Latina, dando soluciones prácticas a los desafíos socioeconómicos y ambientales fundamentales.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Investigar las diferentes ramas de la Inteligencia Artificial</li>
+        <li>Crear soluciones innovadoras para resolver problemas complejos para las empresas en Bolivia y América Latina</li>
+        <li>Transferir tecnología tanto a jóvenes talentos bolivianos como a empresas</li>
+        <li>Desarrollo de Agentes Conversacionales con Inteligencia Artificial</li>
+        <li>Integración de Datos Empresariales para Analíticas Inteligentes</li>
+        <li>Asistente Cognitivo Conversacional en español (Procesamiento del Lenguaje Natural)</li>
+        <li>Análisis de información dispersa sobre cambio climático en Bolivia</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-radio">
+      <h1 class="page-title">Laboratorio de Radiocomunicaciones <span class="route">Ingenierías y Arquitectura</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">Laboratorio especializado en investigación aplicada a sistemas de radiocomunicaciones y satelitales.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Modelado de efectos atmosféricos en comunicaciones satelitales</li>
+        <li>Sistemas en banda Ka y superiores</li>
+        <li>Propagación electromagnética</li>
+        <li>Sistemas de comunicación inalámbrica</li>
+        <li>Vinculado con la carrera de Ingeniería Electrónica y Telecomunicaciones.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-litir">
+      <h1 class="page-title">Laboratorio de Innovación Tecnológica Industrial y Robótica (LITIR) <span class="route">Ingenierías y Arquitectura</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">El funcionamiento del LITIR pretende contribuir de manera importante a la generación de nuevos emprendimientos de base tecnológica y al incremento de la productividad de las empresas, al mejoramiento de la calidad de sus productos y a la reducción de sus costos de producción a través de la automatización, la integración de tecnologías, y la innovación en diseño y construcción de dispositivos y máquinas inteligentes.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Desarrollo de hardware y software</li>
+        <li>Mediciones de análisis vibracional</li>
+        <li>Mantenimiento basado en la condición (MBC) en equipos industriales</li>
+        <li>Diseño de sistemas de automatización industrial</li>
+        <li>Sistemas inteligentes para el monitoreo de desastres naturales</li>
+        <li>Bio-mecatrónica</li>
+        <li>Implementación de algoritmos de inteligencia artificial para detectar fallas en engranajes</li>
+        <li>Análisis de señales y aprendizaje por computadora (2018-)</li>
+        <li>Integración electrónica de dispositivos móviles (2016-2017)</li>
+        <li>Vehículos no-tripulados para aplicaciones civiles (2013-2015)</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-ccms">
+      <h1 class="page-title">Centro de Control y Monitoreo de Satélites <span class="route">Ingenierías y Arquitectura</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">Centro especializado en control, monitoreo y operación de sistemas satelitales para aplicaciones científicas y comerciales.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Control de satélites</li>
+        <li>Monitoreo de comunicaciones satelitales</li>
+        <li>Telemetría y comando</li>
+        <li>Aplicaciones de sistemas satelitales</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-col">
+      <h1 class="page-title">Centro de Operaciones Logísticas <span class="route">Ingenierías y Arquitectura</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">Centro dedicado a la investigación y optimización de cadenas logísticas y de suministro.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Gestión de cadenas de suministro</li>
+        <li>Optimización de procesos logísticos</li>
+        <li>Transporte y distribución</li>
+        <li>Almacenamiento y gestión de inventarios</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-cibiot">
+      <h1 class="page-title">Centro de Investigaciones en Biotecnología <span class="route">Ingenierías y Arquitectura</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">Centro orientado a la generación de conocimientos en el área biotecnológica para proporcionar herramientas y metodologías adecuadas para la industrialización de esta tecnología de punta.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Biotecnología ambiental</li>
+        <li>Fermentaciones</li>
+        <li>Microbiología ambiental e industrial</li>
+        <li>Diseño y optimización de procesos para beneficio minero empleando biotecnología</li>
+        <li>Diseño y construcción de plantas piloto para el tratamiento biológico de aguas residuales</li>
+        <li>Desarrollo de procesos biotecnológicos mediante adaptación de microorganismos para aplicación ambiental</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-lea">
+      <h1 class="page-title">Laboratorio de Energías Alternativas <span class="route">Ingenierías y Arquitectura</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">Laboratorio dedicado a la investigación y desarrollo de fuentes de energía renovable y alternativa.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Energía solar fotovoltaica</li>
+        <li>Energía eólica</li>
+        <li>Biomasa y biocombustibles</li>
+        <li>Eficiencia energética</li>
+        <li>Transición energética sostenible</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-ciee">
+      <h1 class="page-title">Centro de Investigaciones Económicas y Empresariales (CIEE) <span class="route">Ciencias Empresariales y Derecho</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">El CIEE orienta sus actividades de investigación hacia tópicos de economía aplicada, con énfasis en temas de interés nacional y regional, privilegiando el análisis técnico y basado en datos.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Política Económica</li>
+        <li>Política Monetaria</li>
+        <li>Política Fiscal</li>
+        <li>Acuerdos Comerciales Internacionales e Integración Económica</li>
+        <li>Mercado Laboral</li>
+        <li>Desigualdad y Pobreza</li>
+        <li>Desarrollo Regional y Análisis de Sectores Productivos</li>
+        <li>Competitividad, Estudio y Análisis de Mercado</li>
+        <li>Desarrollo Organizacional</li>
+        <li>Desarrollo Humano</li>
+      </ol>
+      <h2 class="section-title">Metodología</h2>
+      <p style="font-size: 14px;">Privilegia el uso de técnicas y métodos cuantitativos matemáticos y estadísticos, modelos econométricos, contables y de equilibrio general computable. Forma parte del Observatorio Ciudadano Cochabamba Nos Une.</p>
+      <h2 class="section-title">Equipo de investigadores</h2>
+      <p style="font-size: 14px;">Pamela Córdova Olivera Ph.D., Soraya Adiva Román Eizaguirre Ph.D., Luis Castro Peñarrieta Ph.D., Joaquín Morales Belpaire Ph.D., Darwin Ugarte Ontiveros Ph.D., Hernán Guillermo Naranjo Mejía Ph.D.(c), MSc. Lorena Heller.</p>
+    </section>
+    <hr class="divider">
+    <section id="cen-cegie">
+      <h1 class="page-title">Centro de Generación de Información y Estadística (CEGIE) <span class="route">Ciencias Empresariales y Derecho</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">El CEGIE se creó con el objetivo de generar información continua: primaria y cartográfica, que permita realizar investigaciones económicas y sociales.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Economía</li>
+        <li>Salud</li>
+        <li>Educación</li>
+        <li>Empleo</li>
+        <li>Vivienda</li>
+        <li>Servicios básicos</li>
+        <li>Bienestar (pobreza-desigualdad)</li>
+        <li>Levantamientos de información cuantitativa y cualitativa para instituciones públicas (Ministerio de Salud, Trabajo, Agua y Saneamiento)</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-ciif">
+      <h1 class="page-title">Centro de Investigación e Innovación en Finanzas (CIIF) <span class="route">Ciencias Empresariales y Derecho</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">Centro especializado en investigación financiera, innovación bancaria y desarrollo de productos financieros.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Análisis financiero</li>
+        <li>Mercado de valores</li>
+        <li>Banca corporativa y de inversión</li>
+        <li>Innovación en productos financieros</li>
+        <li>Educación financiera</li>
+        <li>Gestión de riesgos financieros</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-cich">
+      <h1 class="page-title">Centro de Investigación en Comunicación y Humanidades <span class="route">Ciencias Empresariales y Derecho</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">Centro de investigación dedicado al análisis y producción en el campo de la comunicación, los medios y las humanidades.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Estudios de comunicación</li>
+        <li>Medios y sociedad</li>
+        <li>Comunicación digital y nuevas tecnologías</li>
+        <li>Humanidades aplicadas</li>
+        <li>Producción audiovisual y transmedia</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-labex">
+      <h1 class="page-title">Laboratorio de Economía Experimental (LABEX) <span class="route">Ciencias Empresariales y Derecho</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">El LABEX forma parte del Centro de Investigaciones Económicas y Empresariales (CIEE) de la UPB. Busca comprender a profundidad el comportamiento de las personas para hacer más eficientes estrategias públicas y privadas que mejoran el bienestar social.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Estudio de factores que influyen en la toma de decisiones de individuos o grupos en ambientes controlados</li>
+        <li>Experimentos económicos que utilizan incentivos reales</li>
+        <li>Economía del comportamiento</li>
+        <li>Economía experimental</li>
+        <li>Inició actividades en mayo del 2018.</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <section id="cen-cij">
+      <h1 class="page-title">Centro de Investigaciones Jurídicas <span class="route">Ciencias Empresariales y Derecho</span></h1>
+      <h2 class="section-title">Descripción y misión</h2>
+      <div class="quote">Centro dedicado a la investigación en el campo del derecho, con enfoque en problemáticas nacionales y comparadas.</div>
+      <h2 class="section-title">Líneas de investigación y actividades</h2>
+      <ol>
+        <li>Derecho comercial</li>
+        <li>Derecho internacional</li>
+        <li>Derecho constitucional</li>
+        <li>Gobierno corporativo</li>
+        <li>Investigación jurídica aplicada</li>
+      </ol>
+    </section>
+    <hr class="divider">
+    <!-- PAGINAS NO PROCESADAS -->
+    <section id="paginas-no-procesadas">
+      <h1 class="page-title"><span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span> Páginas no procesadas en este documento</h1>
+
+      <div class="note">
+        <strong>Importante:</strong> El sitio nuevo de UPB (hecho en Framer) tiene la mayoría del contenido en las páginas estructurales que ya están documentadas aquí. Las páginas que se listan abajo son <strong>páginas individuales</strong> (un diplomado específico, una carrera específica, un centro de investigación específico) que tienen su propio contenido detallado, pero su contenido varía con frecuencia (fechas de inicio, modalidades, costos, docentes). Si necesitas el detalle de alguna en particular, indícamela y la proceso individualmente.
+      </div>
+
+      <div class="index-card">
+        <h3><span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span> Páginas individuales de Postgrado</h3>
+        <p>Cada uno de los siguientes programas tiene su propia página con perfil profesional, malla curricular, docentes y precios:</p>
+        <ul>
+          <li><strong>14 maestrías</strong> bajo <code>/programas/postgrado/[nombre]</code></li>
+          <li><strong>19+ diplomados</strong> bajo <code>/programas/postgrado/[nombre]</code></li>
+          <li><strong>2 doctorados</strong> bajo <code>/programas/postgrado/[nombre]</code></li>
+          <li><strong>10+ programas ejecutivos EXEED</strong></li>
+        </ul>
+      </div>
+
+      <div class="index-card">
+        <h3><span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span> Páginas individuales de Pregrado (22 carreras × 3 campus)</h3>
+        <p>El sitio nuevo solo muestra el listado. Las páginas detalladas existen en el sitio legacy bajo:</p>
+        <ul>
+          <li><code>www.upb.edu/pregrado/facultad-de-ciencias-empresariales-y-derecho-faced/[ciudad]/[carrera]</code></li>
+          <li><code>www.upb.edu/pregrado/facultad-de-ingenierias-y-arquitectura-fia/[ciudad]/[carrera]</code></li>
+        </ul>
+        <p>Estas páginas dan 404 al fetch directo (probablemente requieren JavaScript del navegador). Para obtener el contenido detallado de cada carrera (perfil profesional, malla curricular, jefe de carrera, testimonios) se requiere extracción manual o vía Google cache.</p>
+      </div>
+
+      <div class="index-card">
+        <h3><span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></svg></span> Páginas individuales de los 20 Centros de Investigación</h3>
+        <p><span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></span> El detalle de cada uno de los 20 centros está incluido en la sección <a href="#centros-section" style="color: var(--primary);"><strong><span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></svg></span> Detalle de centros (20)</strong></a> al final de este documento.</p>
+      </div>
+
+      <div class="index-card">
+        <h3><span class="icon-wrap"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></span> Otras páginas no procesadas</h3>
+        <ul>
+          <li><code>/internacionalizacion/becas-y-oportunidades-postgrado</code></li>
+          <li><code>/investigacion/publicaciones</code></li>
+          <li><code>/investigacion/comite-de-etica</code></li>
+          <li><code>/conocenos/consejo-de-asesores-internacionales</code></li>
+          <li><code>/conocenos/docentes</code> (profesorado completo)</li>
+          <li><code>/conocenos/estatutos-y-reglamentos</code></li>
+          <li><code>/vinculacion-profesional/bolsa-de-trabajo</code></li>
+        </ul>
+      </div>
+
+      <p style="margin-top: 32px; font-size: 14px; color: var(--muted);"><em>Documento generado el 20 de mayo de 2026 — Para más detalle de alguna página específica, indica cuál y se procesará individualmente.</em></p>
+    </section>
+
+  </main>
+</div>
+
+<script>
+  // Búsqueda simple: oculta secciones que no contengan el texto
+  const searchInput = document.getElementById('searchInput');
+  const sections = document.querySelectorAll('main.main > section');
+  searchInput.addEventListener('input', (e) => {
+    const q = e.target.value.toLowerCase().trim();
+    if (!q) {
+      sections.forEach(s => s.classList.remove('hidden'));
+      return;
+    }
+    sections.forEach(s => {
+      const txt = s.textContent.toLowerCase();
+      if (txt.includes(q)) s.classList.remove('hidden');
+      else s.classList.add('hidden');
+    });
+  });
+
+  // Smooth scroll para anchors
+  document.querySelectorAll('.nav a').forEach(a => {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+</script>
+</body>
+</html>
